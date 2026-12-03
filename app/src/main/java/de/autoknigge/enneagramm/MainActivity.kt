@@ -409,11 +409,16 @@ class MainActivity : AppCompatActivity() {
             }
             val variant = Tritype.variant(this, d)
             if (variant != null) {
-                c.addView(text("Deine Variante: ${variant.name}", 15f, GOLD, true), lp(18))
-                c.addView(text(variant.text, 15f, INK), lp(4))
-                if (variant.shadow.isNotEmpty()) c.addView(text("Schattenseite: ${variant.shadow}", 13f, DIM), lp(6))
+                c.addView(text("Deine Variante: ${variant.name}", 16f, GOLD, true), lp(18))
+                if (variant.tag.isNotEmpty()) c.addView(text(variant.tag, 13f, DIM), lp(2))
+                if (variant.summary.isNotEmpty()) c.addView(text(variant.summary, 14f, INK), lp(8))
+                c.addView(text(variant.text, 15f, INK), lp(8))
+                if (variant.nuance.isNotEmpty()) c.addView(text("Nuance: ${variant.nuance}", 14f, INK), lp(8))
+                if (variant.shadow.isNotEmpty()) c.addView(text("Schattenseite: ${variant.shadow}", 14f, DIM), lp(8))
+                if (variant.lead.isNotEmpty()) c.addView(text("Grundausrichtung: ${variant.lead}", 13f, DIM), lp(10))
+                if (variant.second.isNotEmpty()) c.addView(text("Zweite Zahl (${d[1]}): ${variant.second}", 13f, DIM), lp(4))
                 val on = Tritype.ordersNote(this, d)
-                if (on.isNotEmpty()) c.addView(text(on, 11f, DIM), lp(6))
+                if (on.isNotEmpty()) c.addView(text(on, 11f, DIM), lp(8))
             }
             val (flow, perPos) = Tritype.nuance(d)
             c.addView(text("Was deine Reihenfolge ändert", 13f, GOLD, true), lp(18))

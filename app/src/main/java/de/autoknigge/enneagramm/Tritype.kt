@@ -127,13 +127,19 @@ object Tritype {
         return Group(o.optString("name"), o.optString("text"))
     }
 
-    class Variant(val name: String, val text: String, val shadow: String)
+    class Variant(
+        val name: String, val tag: String, val lead: String, val second: String,
+        val summary: String, val text: String, val nuance: String, val shadow: String
+    )
 
     /** Ausformulierte Variante einer Reihenfolge, falls für die Gruppe vorhanden (zurzeit nur 479). */
     fun variant(ctx: Context, d: List<Int>): Variant? {
         val all: JSONObject = cache ?: loadAll(ctx).also { cache = it }
         val v = all.optJSONObject(key(d))?.optJSONObject("orders")?.optJSONObject(d.joinToString("")) ?: return null
-        return Variant(v.optString("name"), v.optString("text"), v.optString("shadow"))
+        return Variant(
+            v.optString("name"), v.optString("tag"), v.optString("lead"), v.optString("second"),
+            v.optString("summary"), v.optString("text"), v.optString("nuance"), v.optString("shadow")
+        )
     }
 
     fun ordersNote(ctx: Context, d: List<Int>): String {
