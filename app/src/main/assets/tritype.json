@@ -93,7 +93,85 @@
  },
  "468": {
   "name": "Wahrheitsverkünder",
-  "text": "Du bist intuitiv, wissbegierig und beschützend. Du willst originell, selbstsicher und direkt sein. Du bist offen und meinungsstark, zugleich aber tief empfindsam und nach innen gewandt. Deine hohe Empfindsamkeit treibt dich an, mögliche Probleme oder Bedrohungen sofort zu lösen. Du bist hervorragend darin, Widersprüche zu erkennen und versteckte Absichten, Täuschungen und Hintergedanken aufzudecken. Obwohl du sehr freundlich, liebevoll und beschützend bist, kann deine Intensität zu blitzschnellen Reaktionen auf unachtsames oder unüberlegtes Handeln führen."
+  "text": "Du bist intuitiv, wissbegierig und beschützend. Du willst originell, selbstsicher und direkt sein. Du bist offen und meinungsstark, zugleich aber tief empfindsam und nach innen gewandt. Deine hohe Empfindsamkeit treibt dich an, mögliche Probleme oder Bedrohungen sofort zu lösen. Du bist hervorragend darin, Widersprüche zu erkennen und versteckte Absichten, Täuschungen und Hintergedanken aufzudecken. Obwohl du sehr freundlich, liebevoll und beschützend bist, kann deine Intensität zu blitzschnellen Reaktionen auf unachtsames oder unüberlegtes Handeln führen.",
+  "compare": "Im Unterschied zum Seeker 469 tritt hier an die Stelle der friedenssuchenden 9 die kraftvolle 8. Dadurch wird aus dem innerlich suchenden und eher konfliktvermeidenden Typ eine Persönlichkeit, die Widersprüche nicht nur wahrnimmt, sondern sie auch anspricht und gegen vermeintliche Täuschung oder Ungerechtigkeit vorgeht.\n\nDer zentrale Antrieb dieser Gruppe ist: Wahrheit erkennen, sich nicht täuschen lassen und das schützen, was als richtig und wertvoll empfunden wird.\n\nDie Reihenfolge entscheidet, ob die Wahrheitsorientierung eher aus emotionaler Authentizität, aus Wachsamkeit oder aus Durchsetzungskraft hervorgeht.",
+  "basis": "Der Wahrheitsverkünder verbindet die emotionale Sensibilität und Individualität der 4 mit dem Sicherheits- und Wahrheitsbedürfnis der 6 sowie der Durchsetzungsfähigkeit und Schutzbereitschaft der 8.\n\nEr ist intuitiv, wissbegierig, aufmerksam und meinungsstark. Er möchte die Welt verstehen, Widersprüche erkennen und sich nicht mit oberflächlichen Erklärungen zufriedengeben. Dabei besitzt er häufig ein ausgeprägtes Gespür für Unstimmigkeiten, mögliche Gefahren und zwischenmenschliche Spannungen.\n\nDer Wahrheitsverkünder möchte nicht nur wissen, was geschieht, sondern auch, was dahintersteht. Er hinterfragt Aussagen, prüft Motive und sucht nach Zusammenhängen, die anderen möglicherweise entgehen.\n\nDie 4 verleiht ihm emotionale Tiefe und ein starkes Bedürfnis nach Authentizität. Die 6 sorgt für Wachsamkeit, kritisches Denken und die Suche nach Verlässlichkeit. Die 8 bringt Mut, Direktheit und die Bereitschaft, sich gegen Widerstände zu behaupten.\n\nNach außen kann der Wahrheitsverkünder selbstbewusst, direkt und beschützend wirken. Innerlich ist er jedoch oft sehr sensibel und reagiert stark auf Ungerechtigkeit, Täuschung oder mangelnde Rücksichtnahme.\n\nDie drei Typen erfüllen unterschiedliche Funktionen:\n• Die 4 verleiht Individualität, emotionale Tiefe und den Wunsch nach authentischer Wahrheit.\n• Die 6 bringt Wachsamkeit, Hinterfragen, Loyalität und das Erkennen möglicher Widersprüche.\n• Die 8 sorgt für Stärke, Entschlossenheit, Schutz und die Fähigkeit, eine erkannte Wahrheit zu vertreten.\n\nDie Reihenfolge bestimmt, welche dieser Qualitäten die Persönlichkeit am stärksten prägt und wie die beiden anderen Typen eingesetzt werden.",
+  "distinction": "Die Wahrheitsverkünder-Gruppe unterscheidet sich vom Seeker durch die starke Durchsetzungs- und Schutzorientierung der 8.\n\nDer Seeker möchte vor allem verstehen, worauf er sich verlassen kann, und sucht nach innerer Sicherheit und Frieden.\n\nDer Wahrheitsverkünder möchte darüber hinaus handeln, wenn er etwas als falsch, unehrlich oder bedrohlich empfindet. Er ist stärker bereit, Widersprüche anzusprechen, Grenzen zu setzen und sich gegen Widerstände zu behaupten.\n\nDie 4 möchte authentisch sein. Die 6 möchte Wahrheit und Verlässlichkeit erkennen. Die 8 möchte schützen und sich durchsetzen.\n\nJe nach Reihenfolge entsteht daraus eine andere Persönlichkeit:\n• 4 zuerst: „Ich möchte meine persönliche Wahrheit erkennen und vertreten.“\n• 6 zuerst: „Ich möchte wissen, was stimmt und worauf ich mich verlassen kann.“\n• 8 zuerst: „Ich möchte handeln, schützen und verhindern, dass Unrecht geschieht.“\n\nDer Wahrheitsverkünder ist in seiner Grundstruktur ein intuitiver, wissbegieriger und beschützender Persönlichkeitstyp, dessen Individualität, Wahrheitsorientierung und Durchsetzungskraft je nach Reihenfolge unterschiedlich miteinander verbunden werden.",
+  "orders_note": "Die Reihenfolge verändert nicht die drei vorhandenen Qualitäten, sondern ihre Hierarchie, Funktion und Ausdrucksform. Die zweite Zahl ist besonders wichtig, weil sie zeigt, welche Strategie der dominante Typ bevorzugt einsetzt. Die dritte Zahl wirkt als zusätzliche Färbung und beeinflusst, wie die beiden führenden Qualitäten nach außen ergänzt werden.",
+  "orders": {
+   "468": {
+    "name": "Leidenschaftlicher Wahrheitsverkünder",
+    "tag": "individualistisch, intuitiv, kritisch und leidenschaftlich",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem authentisch sein und ihre persönliche Wahrheit bewahren. Die 6 hilft, diese Wahrheit zu überprüfen. Die 8 sorgt dafür, dass die Person bereit ist, für ihre Überzeugungen einzustehen.",
+    "motto": "4 zuerst: „Ich möchte meine persönliche Wahrheit erkennen und vertreten.“",
+    "second": "Individualität wird durch Hinterfragen und Wahrheitsprüfung vertieft",
+    "summary": "Individualität wird durch Hinterfragen vertieft und durch Stärke vertreten.",
+    "text": "Die 4 steht an erster Stelle. Der Mensch möchte seine eigene Identität verstehen und sich als authentische, unverwechselbare Persönlichkeit erleben.\n\nDie 6 unterstützt dieses Streben durch Hinterfragen, Beobachten und die Suche nach verlässlichen Erkenntnissen. Der Mensch möchte verstehen, was hinter einer Aussage oder einem Verhalten steht und ob es mit seiner Wahrnehmung übereinstimmt.\n\nDie 8 verleiht schließlich den Mut, die eigene Erkenntnis auszusprechen und sich gegen Widerstände zu behaupten.\n\nDer 468 ist besonders stark von seiner persönlichen Wahrnehmung und emotionalen Überzeugung geprägt. Er möchte nicht schweigen, wenn er etwas als falsch, unehrlich oder ungerecht empfindet.",
+    "nuance": "Ein emotional tiefgründiger, intuitiver und leidenschaftlicher Mensch, der seine persönliche Wahrheit sucht, Widersprüche erkennt und bereit ist, diese offen zu vertreten.",
+    "shadow": "Empfindlichkeit gegenüber Zurückweisung, intensive Reaktionen auf vermeintliche Täuschung und die Tendenz, persönliche Verletzungen als Beweis für die Unaufrichtigkeit anderer zu interpretieren."
+   },
+   "486": {
+    "name": "Entschlossener Individualist",
+    "tag": "authentisch, selbstbehauptend, unabhängig und kritisch",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem authentisch sein und ihre persönliche Wahrheit bewahren. Die 6 hilft, diese Wahrheit zu überprüfen. Die 8 sorgt dafür, dass die Person bereit ist, für ihre Überzeugungen einzustehen.",
+    "motto": "4 zuerst: „Ich möchte meine persönliche Wahrheit erkennen und vertreten.“",
+    "second": "Individualität wird durch Stärke und Selbstbehauptung geschützt",
+    "summary": "Individualität wird zuerst verteidigt und anschließend durch kritische Prüfung abgesichert.",
+    "text": "Auch hier steht die 4 an erster Stelle. Individualität und emotionale Authentizität bilden den Ausgangspunkt.\n\nIm Unterschied zum 468 folgt jedoch die 8 vor der 6. Dadurch wird die Selbstbehauptung stärker betont. Der Mensch möchte seine Überzeugungen nicht nur überprüfen, sondern sie auch verteidigen und gegen Einschränkungen schützen.\n\nDie 6 ergänzt diese Haltung durch Wachsamkeit und kritisches Hinterfragen. Sie hilft, mögliche Risiken und Widersprüche zu erkennen, bevor die Person handelt.",
+    "nuance": "Ein unabhängiger, leidenschaftlicher und selbstbehauptender Mensch, der seine persönliche Wahrheit verteidigt und sich nicht gerne einschüchtern oder manipulieren lässt.",
+    "shadow": "Starke Abwehrreaktionen, Misstrauen und die Tendenz, sich frühzeitig gegen andere zu stellen, wenn die eigene Identität oder Freiheit bedroht erscheint."
+   },
+   "648": {
+    "name": "Wachsamer Idealist",
+    "tag": "aufmerksam, sensibel, hinterfragend und beschützend",
+    "lead": "Kopfführend (6 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem erkennen, worauf sie sich verlassen können. Die 4 verleiht der Suche emotionale Bedeutung. Die 8 ermöglicht es, erkannte Gefahren oder Ungerechtigkeiten aktiv anzugehen.",
+    "motto": "6 zuerst: „Ich möchte wissen, was stimmt und worauf ich mich verlassen kann.“",
+    "second": "Sicherheitsbedürfnis erhält emotionale Tiefe und persönliche Bedeutung",
+    "summary": "Sicherheit wird durch emotionale Tiefe und persönliche Überzeugung ergänzt und durch Stärke verteidigt.",
+    "text": "Die 6 steht an erster Stelle. Der Mensch sucht zunächst nach Sicherheit, Orientierung und verlässlichen Einschätzungen.\n\nDie 4 an zweiter Stelle verleiht dieser Suche eine persönliche und emotionale Tiefe. Die Person möchte nicht nur wissen, was sicher oder richtig ist, sondern auch, was ihrer inneren Überzeugung entspricht.\n\nDie 8 sorgt dafür, dass erkannte Gefahren oder Ungerechtigkeiten nicht nur beobachtet, sondern auch aktiv angegangen werden.",
+    "nuance": "Ein aufmerksamer, sensibler und kritischer Mensch, der nach verlässlicher Wahrheit sucht und bereit ist, sich für seine Überzeugungen und andere Menschen einzusetzen.",
+    "shadow": "Übermäßiges Hinterfragen, emotionale Verunsicherung und die Tendenz, mögliche Bedrohungen frühzeitig als Anlass für eine konfrontative Reaktion zu nehmen."
+   },
+   "684": {
+    "name": "Beschützender Skeptiker",
+    "tag": "wachsam, direkt, entschlossen und kontrollierend",
+    "lead": "Kopfführend (6 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem erkennen, worauf sie sich verlassen können. Die 4 verleiht der Suche emotionale Bedeutung. Die 8 ermöglicht es, erkannte Gefahren oder Ungerechtigkeiten aktiv anzugehen.",
+    "motto": "6 zuerst: „Ich möchte wissen, was stimmt und worauf ich mich verlassen kann.“",
+    "second": "Sicherheitsbedürfnis wird durch Schutz und Durchsetzung abgesichert",
+    "summary": "Sicherheit wird durch Durchsetzung und Schutz angestrebt; die 4 verleiht dieser Haltung eine persönliche Färbung.",
+    "text": "Die 6 führt und sucht nach Orientierung, Sicherheit und Verlässlichkeit.\n\nDie 8 steht an zweiter Stelle und verleiht der Persönlichkeit eine besonders entschlossene und direkte Ausrichtung. Der Mensch möchte sich nicht nur vor möglichen Gefahren schützen, sondern auch aktiv Einfluss nehmen und Kontrolle über die Situation gewinnen.\n\nDie 4 an dritter Stelle bringt eine persönliche und emotionale Färbung ein. Sie sorgt dafür, dass hinter der starken Haltung eine ausgeprägte Sensibilität und ein Bedürfnis nach Authentizität bestehen.",
+    "nuance": "Ein wachsam-selbstbewusster, direkter und beschützender Mensch, der Risiken erkennt, sich nicht leicht einschüchtern lässt und seine Überzeugungen mit Nachdruck vertritt.",
+    "shadow": "Misstrauen, Kontrollbedürfnis und die Neigung, bei Unsicherheit schnell in eine kämpferische Haltung zu wechseln. Die eigene Verletzlichkeit kann dabei hinter Härte verborgen bleiben."
+   },
+   "846": {
+    "name": "Werteorientierter Beschützer",
+    "tag": "kraftvoll, leidenschaftlich, werteorientiert und kritisch",
+    "lead": "Bauchführend (8 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem selbstbestimmt handeln und schützen, was ihnen wichtig ist. Die 6 hilft, Risiken und Widersprüche zu erkennen. Die 4 bringt persönliche Überzeugung und emotionale Tiefe ein.",
+    "motto": "8 zuerst: „Ich möchte handeln, schützen und verhindern, dass Unrecht geschieht.“",
+    "second": "Stärke wird durch persönliche Werte und emotionale Überzeugung geprägt",
+    "summary": "Stärke dient der Verteidigung persönlicher Werte und wird durch Wachsamkeit ergänzt.",
+    "text": "Die 8 steht an erster Stelle. Der Mensch möchte selbstbestimmt handeln, Einfluss nehmen und sich sowie andere vor Bedrohungen schützen.\n\nDie 4 an zweiter Stelle verleiht dieser Stärke eine persönliche und emotionale Grundlage. Die Person kämpft häufig nicht nur um Macht oder Kontrolle, sondern für etwas, das sie als innerlich richtig, authentisch oder besonders wertvoll empfindet.\n\nDie 6 ergänzt diese Haltung durch Wachsamkeit und kritisches Denken. Sie hilft, mögliche Gefahren, Widersprüche und unzuverlässige Absichten zu erkennen.",
+    "nuance": "Ein kraftvoller, leidenschaftlicher und werteorientierter Mensch, der seine Überzeugungen verteidigt und sich für Menschen oder Anliegen einsetzt, die ihm wichtig sind.",
+    "shadow": "Übermäßiger Beschützerinstinkt, starke emotionale Reaktionen und die Tendenz, andere zu kontrollieren, wenn die eigenen Werte oder Bezugspersonen bedroht erscheinen."
+   },
+   "864": {
+    "name": "Strategischer Wahrheitswächter",
+    "tag": "selbstbewusst, wachsam, analytisch und handlungsorientiert",
+    "lead": "Bauchführend (8 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem selbstbestimmt handeln und schützen, was ihnen wichtig ist. Die 6 hilft, Risiken und Widersprüche zu erkennen. Die 4 bringt persönliche Überzeugung und emotionale Tiefe ein.",
+    "motto": "8 zuerst: „Ich möchte handeln, schützen und verhindern, dass Unrecht geschieht.“",
+    "second": "Stärke wird durch Wachsamkeit und kritisches Hinterfragen unterstützt",
+    "summary": "Stärke wird durch kritisches Hinterfragen und Absicherung unterstützt und erhält durch die 4 eine individuelle Färbung.",
+    "text": "Die 8 bildet das Zentrum. Der Mensch möchte selbstbestimmt handeln, Einfluss nehmen und sich nicht von anderen kontrollieren lassen.\n\nDie 6 steht an zweiter Stelle und unterstützt die 8 durch Wachsamkeit, Analyse und das Erkennen möglicher Risiken. Der Mensch möchte nicht unvorbereitet handeln und prüft, wem oder welchen Informationen er vertrauen kann.\n\nDie 4 an dritter Stelle verleiht dem Ganzen eine individuelle und emotionale Färbung. Sie sorgt dafür, dass hinter der entschlossenen Haltung eine persönliche Vorstellung von Authentizität und Gerechtigkeit steht.",
+    "nuance": "Ein selbstbewusster, kritischer und strategisch denkender Mensch, der mögliche Täuschungen erkennt, Risiken einschätzt und entschlossen handelt, wenn er eine Bedrohung wahrnimmt.",
+    "shadow": "Übermäßige Kontrolle, Misstrauen und die Tendenz, Informationen oder Motive anderer zu stark zu überprüfen. Emotionale Bedürfnisse können zugunsten von Stärke und Handlungsfähigkeit zurückgestellt werden."
+   }
+  }
  },
  "469": {
   "name": "Seeker",
