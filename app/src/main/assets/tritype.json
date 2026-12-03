@@ -97,7 +97,85 @@
  },
  "469": {
   "name": "Seeker",
-  "text": "Du bist intuitiv, wissbegierig und aufgeschlossen. Du strebst nach Originalität, Selbstsicherheit und innerem Frieden. Du bist sehr empfindsam und fühlst dich leicht zurückhaltend und gehemmt. Du denkst tiefgründig nach, bist seelisch sehr stark und kannst mit heftigen Selbstzweifeln kämpfen. Du suchst Antworten auf die Fragen des Lebens und brauchst deshalb Bestätigung aus verschiedenen Quellen. Du willst eigen sein, meidest aber Konfrontationen, weil du eine Trennung fürchtest."
+  "text": "Du bist intuitiv, wissbegierig und aufgeschlossen. Du strebst nach Originalität, Selbstsicherheit und innerem Frieden. Du bist sehr empfindsam und fühlst dich leicht zurückhaltend und gehemmt. Du denkst tiefgründig nach, bist seelisch sehr stark und kannst mit heftigen Selbstzweifeln kämpfen. Du suchst Antworten auf die Fragen des Lebens und brauchst deshalb Bestätigung aus verschiedenen Quellen. Du willst eigen sein, meidest aber Konfrontationen, weil du eine Trennung fürchtest.",
+  "compare": "Die Seeker-Gruppe 469 verbindet emotionale Tiefe (4), Sicherheits- und Orientierungsbedürfnis (6) sowie Friedenssehnsucht (9).\n\nIm Unterschied zum Gentle Spirit 479 fehlt hier die optimistische, abenteuerorientierte 7. An ihre Stelle tritt die 6 mit ihrem Bedürfnis nach Verlässlichkeit, Gewissheit und Bestätigung. Der Seeker sucht deshalb nicht einfach nach neuen Möglichkeiten, sondern nach Antworten, die innerlich Sicherheit und Orientierung geben.\n\nFür die Drei-Typen-Matrix lassen sich die sechs Varianten wieder nach dem dominierenden Zentrum unterscheiden: 4 zuerst, 6 zuerst und 9 zuerst. Innerhalb dieser Gruppen verändert die zweite Zahl die bevorzugte Strategie, während die dritte Zahl eine ergänzende Färbung liefert.",
+  "basis": "Der Seeker verbindet die emotionale Sensibilität und Individualität der 4 mit dem Sicherheits- und Orientierungsbedürfnis der 6 sowie der Friedenssehnsucht und Gelassenheit der 9.\n\nEr ist intuitiv, wissbegierig, tiefgründig und aufgeschlossen. Er möchte die Welt verstehen, Antworten auf grundlegende Fragen finden und sich ein eigenes Bild von der Wirklichkeit machen. Dabei sucht er nach Erkenntnissen, die sowohl emotional als auch verstandesmäßig überzeugen.\n\nDer Seeker besitzt häufig eine ausgeprägte innere Wahrnehmung. Er nimmt Zwischentöne, Stimmungen und Widersprüche wahr und beschäftigt sich intensiv mit deren Bedeutung. Gleichzeitig kann er sich unsicher fühlen und dazu neigen, seine Einschätzungen durch unterschiedliche Quellen oder andere Menschen bestätigen zu lassen.\n\nNach außen wirkt er oft zurückhaltend, freundlich und friedfertig. Innerlich können jedoch starke Gefühle, Zweifel und ein ausgeprägtes Bedürfnis nach Orientierung vorhanden sein.\n\nDie drei Typen erfüllen unterschiedliche Funktionen:\n• Die 4 verleiht Individualität, emotionale Tiefe und den Wunsch nach authentischem Selbstausdruck.\n• Die 6 bringt Wachsamkeit, Hinterfragen, Loyalität und das Bedürfnis nach Sicherheit und Gewissheit.\n• Die 9 sorgt für Gelassenheit, Vermittlung, Harmonie und die Vermeidung unnötiger Konflikte.\n\nDie Reihenfolge bestimmt, welche dieser Qualitäten die Persönlichkeit am stärksten prägt und wie die beiden anderen Typen eingesetzt werden.",
+  "distinction": "Die Seeker-Gruppe unterscheidet sich vom Gentle Spirit durch das ausgeprägte Bedürfnis nach Sicherheit und Bestätigung. Im Unterschied zum Messenger fehlt die starke Durchsetzungs- und Schutzorientierung der 8.\n\nDer Seeker möchte nicht primär neue Möglichkeiten verwirklichen oder sich gegen Widerstände behaupten. Er möchte verstehen, worauf er sich verlassen kann und wie er sich selbst und die Welt einordnen soll.\n\nDie 4 möchte authentisch sein. Die 6 möchte Gewissheit und Orientierung gewinnen. Die 9 möchte Frieden und Verbindung bewahren.\n\nJe nach Reihenfolge entsteht daraus eine andere Persönlichkeit:\n• 4 zuerst: „Ich möchte verstehen, wer ich bin und was meine Gefühle bedeuten.“\n• 6 zuerst: „Ich möchte wissen, worauf ich mich verlassen kann.“\n• 9 zuerst: „Ich möchte inneren Frieden finden und meine Verbindung zur Welt bewahren.“\n\nDer Seeker ist in seiner Grundstruktur ein intuitiver, wissbegieriger und aufgeschlossener Persönlichkeitstyp, dessen Individualität, Sicherheitsbedürfnis und Friedenssehnsucht je nach Reihenfolge unterschiedlich miteinander verbunden werden.",
+  "orders_note": "Die Reihenfolge verändert nicht die drei vorhandenen Qualitäten, sondern ihre Hierarchie, Funktion und Ausdrucksform. Die zweite Zahl ist besonders wichtig, weil sie zeigt, welche Strategie der dominante Typ bevorzugt einsetzt. Die dritte Zahl wirkt als zusätzliche Färbung und beeinflusst, wie die beiden führenden Qualitäten nach außen ergänzt werden.",
+  "orders": {
+   "469": {
+    "name": "Tiefgründiger Sucher",
+    "tag": "individualistisch, wissbegierig, sensibel und nachdenklich",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem ihre eigene Identität und emotionale Wahrheit verstehen. Die 6 hilft, diese Wahrheit zu überprüfen und abzusichern. Die 9 sorgt dafür, dass die intensive Suche nicht zu anhaltender Unruhe führt.",
+    "motto": "4 zuerst: „Ich möchte verstehen, wer ich bin und was meine Gefühle bedeuten.“",
+    "second": "Individualität wird durch Hinterfragen und Sicherheitsbedürfnis vertieft",
+    "summary": "Individualität wird durch Hinterfragen und Sicherheitsbedürfnis vertieft und durch Friedenssehnsucht ausgeglichen.",
+    "text": "Die 4 steht an erster Stelle. Der Mensch möchte seine eigene Identität verstehen und sich als unverwechselbare Persönlichkeit erleben.\n\nDie 6 unterstützt dieses Streben durch Nachdenken, Hinterfragen und die Suche nach verlässlichen Antworten. Der Mensch möchte nicht nur fühlen, sondern auch verstehen, warum er so empfindet und welche Bedeutung seine Erfahrungen haben.\n\nDie 9 ergänzt diese intensive Suche durch Friedenssehnsucht und den Wunsch, trotz innerer Zweifel mit sich und anderen im Einklang zu bleiben.",
+    "nuance": "Ein sensibler, introspektiver und wissbegieriger Mensch, der seine Identität verstehen möchte und nach Erkenntnissen sucht, die ihm emotionale und geistige Sicherheit geben.",
+    "shadow": "Selbstzweifel, Grübeln und die Tendenz, die eigene Identität immer wieder infrage zu stellen. Konflikte werden möglicherweise vermieden, obwohl innerlich starke Gefühle vorhanden sind."
+   },
+   "496": {
+    "name": "Harmoniesuchender Zweifler",
+    "tag": "empfindsam, zurückhaltend, friedenssuchend und bestätigungsbedürftig",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem ihre eigene Identität und emotionale Wahrheit verstehen. Die 6 hilft, diese Wahrheit zu überprüfen und abzusichern. Die 9 sorgt dafür, dass die intensive Suche nicht zu anhaltender Unruhe führt.",
+    "motto": "4 zuerst: „Ich möchte verstehen, wer ich bin und was meine Gefühle bedeuten.“",
+    "second": "Individualität sucht zunächst Ruhe und Harmonie",
+    "summary": "Individualität sucht zunächst Ruhe und anschließend Bestätigung und Orientierung.",
+    "text": "Auch hier steht die 4 an erster Stelle. Individualität und emotionale Authentizität bilden den Ausgangspunkt.\n\nIm Unterschied zum 469 folgt jedoch die 9 vor der 6. Dadurch wird der Wunsch nach innerer Ruhe und zwischenmenschlicher Harmonie stärker betont.\n\nDie Person möchte sich selbst verstehen, aber möglichst ohne anhaltende innere oder äußere Unruhe. Die 6 bringt anschließend das Bedürfnis nach Gewissheit, Orientierung und Bestätigung ein.",
+    "nuance": "Ein empfindsamer, zurückhaltender und friedenssuchender Mensch, der seine Individualität bewahren möchte, dabei aber auf Sicherheit und ein harmonisches Umfeld angewiesen ist.",
+    "shadow": "Rückzug, Unentschlossenheit und das Aufschieben eigener Entscheidungen. Zweifel können entstehen, wenn die Person versucht, gleichzeitig sich selbst treu zu bleiben und jede Störung der Harmonie zu vermeiden."
+   },
+   "649": {
+    "name": "Vorsichtiger Idealist",
+    "tag": "wachsam, tiefgründig, emotional und orientierungsbedürftig",
+    "lead": "Kopfführend (6 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem Gewissheit und Orientierung gewinnen. Die 4 verleiht der Suche Individualität und emotionale Tiefe. Die 9 hilft, Unsicherheit durch Ruhe und Ausgleich zu bewältigen.",
+    "motto": "6 zuerst: „Ich möchte wissen, worauf ich mich verlassen kann.“",
+    "second": "Sicherheitsbedürfnis erhält emotionale Tiefe und persönliche Bedeutung",
+    "summary": "Sicherheit wird durch emotionale Tiefe und persönliche Bedeutung ergänzt.",
+    "text": "Die 6 steht an erster Stelle. Der Mensch sucht zunächst nach Orientierung, Sicherheit und verlässlichen Einschätzungen.\n\nDie 4 an zweiter Stelle verleiht dieser Suche eine persönliche und emotionale Tiefe. Die Person möchte nicht einfach irgendeine Antwort finden, sondern eine, die mit ihrem inneren Erleben und ihren individuellen Überzeugungen übereinstimmt.\n\nDie 9 ergänzt diese Suche durch Friedenssehnsucht und die Bereitschaft, unterschiedliche Sichtweisen zu berücksichtigen.",
+    "nuance": "Ein aufmerksamer, sensibler und nachdenklicher Mensch, der Sicherheit durch ein tiefes Verständnis seiner selbst und der Welt gewinnen möchte.",
+    "shadow": "Übermäßiges Hinterfragen, emotionale Verunsicherung und die Neigung, sich bei widersprüchlichen Informationen zurückzuziehen oder die eigene Einschätzung zu relativieren."
+   },
+   "694": {
+    "name": "Friedensorientierter Berater",
+    "tag": "vorsichtig, verständnisvoll, vermittelnd und harmoniesuchend",
+    "lead": "Kopfführend (6 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem Gewissheit und Orientierung gewinnen. Die 4 verleiht der Suche Individualität und emotionale Tiefe. Die 9 hilft, Unsicherheit durch Ruhe und Ausgleich zu bewältigen.",
+    "motto": "6 zuerst: „Ich möchte wissen, worauf ich mich verlassen kann.“",
+    "second": "Sicherheitsbedürfnis wird durch Vermittlung und Friedenssuche reguliert",
+    "summary": "Sicherheit wird durch Harmonie und Vermittlung angestrebt.",
+    "text": "Die 6 führt und sucht nach Verlässlichkeit, Orientierung und Sicherheit.\n\nDie 9 steht an zweiter Stelle und beeinflusst die Art, wie diese Sicherheit angestrebt wird. Die Person möchte möglichst eine Lösung finden, die Konflikte reduziert und die Verbindung zu anderen Menschen erhält.\n\nDie 4 an dritter Stelle bringt eine individuelle und emotionale Färbung ein. Sie sorgt dafür, dass hinter der sachlichen oder vermittelnden Haltung eine persönliche Sensibilität und ein Bedürfnis nach Authentizität bestehen.",
+    "nuance": "Ein vorsichtiger, verständnisvoller und vermittelnder Mensch, der Sicherheit durch Orientierung, gegenseitiges Vertrauen und harmonische Beziehungen sucht.",
+    "shadow": "Übermäßige Anpassung, Konfliktvermeidung und das Zurückstellen eigener Gefühle. Die Person könnte ihre eigene Position verlieren, wenn sie zu sehr versucht, alle Beteiligten zu berücksichtigen."
+   },
+   "946": {
+    "name": "Stiller Individualist",
+    "tag": "gelassen, feinfühlig, authentisch und zurückhaltend",
+    "lead": "Bauchführend (9 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem innere Ruhe und Verbindung bewahren. Die 4 bringt persönliche Tiefe ein, während die 6 hilft, mögliche Unsicherheiten zu erkennen und zu bewältigen.",
+    "motto": "9 zuerst: „Ich möchte inneren Frieden finden und meine Verbindung zur Welt bewahren.“",
+    "second": "Friedenssehnsucht wird durch Individualität und emotionale Tiefe geprägt",
+    "summary": "Frieden wird durch emotionale Authentizität und anschließend durch Sicherheit ergänzt.",
+    "text": "Die 9 steht an erster Stelle. Das grundlegende Bedürfnis ist innerer Frieden, Gelassenheit und eine möglichst ungestörte Verbindung zur Umwelt.\n\nDie 4 an zweiter Stelle verleiht dieser Friedenssehnsucht eine persönliche und emotionale Tiefe. Der Mensch möchte nicht einfach angepasst oder unauffällig sein, sondern sich auf eine stille, authentische Weise selbst erleben.\n\nDie 6 ergänzt diese Ausrichtung durch Wachsamkeit und das Bedürfnis nach Sicherheit. Sie kann dazu beitragen, mögliche Risiken und Unsicherheiten wahrzunehmen.",
+    "nuance": "Ein ruhiger, feinfühliger und innerlich tiefgründiger Mensch, der seine Individualität bewahren möchte, ohne den Frieden mit seiner Umwelt zu gefährden.",
+    "shadow": "Stiller Rückzug, Selbstvergessenheit und die Tendenz, eigene Wünsche zu unterdrücken. Zweifel können entstehen, wenn persönliche Bedürfnisse mit dem Wunsch nach Harmonie kollidieren."
+   },
+   "964": {
+    "name": "Sicherheitsorientierter Friedenssucher",
+    "tag": "ruhig, vorsichtig, verlässlichkeitsorientiert und sensibel",
+    "lead": "Bauchführend (9 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem innere Ruhe und Verbindung bewahren. Die 4 bringt persönliche Tiefe ein, während die 6 hilft, mögliche Unsicherheiten zu erkennen und zu bewältigen.",
+    "motto": "9 zuerst: „Ich möchte inneren Frieden finden und meine Verbindung zur Welt bewahren.“",
+    "second": "Friedenssehnsucht wird durch Orientierung und Absicherung unterstützt",
+    "summary": "Frieden wird zuerst durch Orientierung und Verlässlichkeit abgesichert und erhält anschließend eine individuelle Färbung.",
+    "text": "Die 9 bildet das Zentrum. Der Mensch möchte einen Zustand innerer Ruhe und äußerer Harmonie erreichen.\n\nDie 6 steht an zweiter Stelle und sorgt dafür, dass die Person diese Ruhe durch Orientierung, Verlässlichkeit und das Überprüfen möglicher Risiken absichert.\n\nDie 4 an dritter Stelle verleiht dem Ganzen eine persönliche und emotionale Färbung. Sie bringt eine stille Sehnsucht nach Individualität und Authentizität ein.",
+    "nuance": "Ein gelassener, vorsichtiger und sensibler Mensch, der inneren Frieden durch Sicherheit und ein möglichst stimmiges Verständnis seiner selbst und seiner Umwelt sucht.",
+    "shadow": "Vermeidung von Entscheidungen, übermäßige Vorsicht und die Tendenz, eigene Wünsche erst dann zuzulassen, wenn alle Zweifel ausgeräumt sind."
+   }
+  }
  },
  "478": {
   "name": "Messenger",
