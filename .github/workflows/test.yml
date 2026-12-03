@@ -27,7 +27,7 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version: "8.14.3"
+          gradle-version: "9.9.3"
 
       - name: Keystore bereitstellen
         run: printf '%s' "${{ secrets.KEYSTORE_BASE64 }}" | tr -cd 'A-Za-z0-9+/=' | base64 -d > "$RUNNER_TEMP/release.jks"
@@ -48,10 +48,10 @@ jobs:
             -PKEY_ALIAS="$KS_ALIAS_C" \
             -PKEY_PASSWORD="$KS_KEY_PW_C"
 
-      - name: Als Release "tritype-test" ablegen
+      - name: Als Release "gradle9-test" ablegen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp app/build/outputs/apk/release/app-release.apk Enneagramm-Tritype-Test.apk
-          gh release delete tritype-test --yes --cleanup-tag 2>/dev/null || true
-          gh release create tritype-test Enneagramm-Tritype-Test.apk --prerelease --title "Matrix Tritype-Test (parallel zur Play-Version)" --notes "Eigene App (de.autoknigge.enneagramm.tritype) mit Test-Anzeigen. Kann neben der Play-Version installiert werden. Aus Commit ${{ github.sha }}" --target "${{ github.sha }}"
+          cp app/build/outputs/apk/release/app-release.apk Enneagramm-Gradle9.apk
+          gh release delete gradle9-test --yes --cleanup-tag 2>/dev/null || true
+          gh release create gradle9-test Enneagramm-Gradle9.apk --prerelease --title "Matrix Tritype-Test (parallel zur Play-Version)" --notes "Eigene App (de.autoknigge.enneagramm.tritype) mit Test-Anzeigen. Kann neben der Play-Version installiert werden. Aus Commit ${{ github.sha }}" --target "${{ github.sha }}"
