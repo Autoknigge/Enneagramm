@@ -89,7 +89,85 @@
  },
  "459": {
   "name": "Kontemplativer",
-  "text": "Du bist intuitiv, wissbegierig und tolerant. Du strebst nach Originalität, Weisheit und innerem Frieden. Du bist sehr selbstreflektiert, aber zugleich schüchtern, zurückhaltend und gehemmt. Du brauchst regelmäßig Zeit für dich, um über deine Gedanken und Gefühle nachzudenken. Weil Emotionen dich leicht überwältigen, fällt es dir schwer, deine Ideen und Gefühle auszudrücken. Es verletzt dich, wenn Extrovertierte dich nicht nach deinen Gedanken und Meinungen fragen, weil sie nicht merken, dass auch du dich unwohl fühlen könntest."
+  "text": "Du bist intuitiv, wissbegierig und tolerant. Du strebst nach Originalität, Weisheit und innerem Frieden. Du bist sehr selbstreflektiert, aber zugleich schüchtern, zurückhaltend und gehemmt. Du brauchst regelmäßig Zeit für dich, um über deine Gedanken und Gefühle nachzudenken. Weil Emotionen dich leicht überwältigen, fällt es dir schwer, deine Ideen und Gefühle auszudrücken. Es verletzt dich, wenn Extrovertierte dich nicht nach deinen Gedanken und Meinungen fragen, weil sie nicht merken, dass auch du dich unwohl fühlen könntest.",
+  "compare": "Die kontemplative Gruppe 459 verbindet emotionale Tiefe (4), Wissensorientierung und Rückzug (5) sowie Friedenssehnsucht (9).\n\nSie unterscheidet sich vom Seeker 469 vor allem durch die 5 anstelle der 6. Während der Seeker Sicherheit und Bestätigung durch Hinterfragen und Rückversicherung sucht, zieht sich der Kontemplative eher zurück, um selbstständig zu beobachten, nachzudenken und ein eigenes Verständnis zu entwickeln.\n\nDer zentrale Antrieb dieser Gruppe ist: sich selbst und die Welt tiefgehend verstehen, ohne dabei die innere Ruhe und persönliche Unabhängigkeit zu verlieren.\n\nDie Reihenfolge entscheidet, ob die Kontemplation eher von emotionaler Individualität, geistiger Zurückgezogenheit oder dem Wunsch nach innerem Frieden ausgeht.",
+  "basis": "Der Kontemplative verbindet die emotionale Sensibilität und Individualität der 4 mit der Wissensorientierung und geistigen Zurückgezogenheit der 5 sowie der Friedenssehnsucht und Gelassenheit der 9.\n\nEr ist intuitiv, wissbegierig, tiefgründig und tolerant. Er möchte die Welt verstehen, Zusammenhänge erkennen und sich ein eigenes, fundiertes Bild von der Wirklichkeit machen. Dabei bevorzugt er häufig die stille Beobachtung gegenüber einer unmittelbaren Beteiligung.\n\nDer Kontemplative benötigt regelmäßig Zeit für sich, um Gedanken und Gefühle zu ordnen. Er kann sehr viel innerlich erleben und reflektieren, ohne dieses Erleben nach außen sichtbar zu machen.\n\nDie 4 verleiht ihm emotionale Tiefe und den Wunsch nach authentischem Selbstausdruck. Die 5 sorgt für geistige Unabhängigkeit, Beobachtung und Wissensvertiefung. Die 9 bringt Gelassenheit, Toleranz und das Bedürfnis nach innerer Ruhe ein.\n\nNach außen wirkt der Kontemplative häufig ruhig, zurückhaltend und unaufdringlich. Innerlich kann er jedoch sehr empfindsam, gedanklich aktiv und mit einer Vielzahl persönlicher Fragen beschäftigt sein.\n\nDie drei Typen erfüllen unterschiedliche Funktionen:\n• Die 4 verleiht Individualität, emotionale Tiefe und den Wunsch nach authentischem Erleben.\n• Die 5 bringt Wissensdurst, Beobachtung, geistige Unabhängigkeit und Rückzug.\n• Die 9 sorgt für Gelassenheit, Toleranz, Vermittlung und die Vermeidung unnötiger Konflikte.\n\nDie Reihenfolge bestimmt, welche dieser Qualitäten die Persönlichkeit am stärksten prägt und wie die beiden anderen Typen eingesetzt werden.",
+  "distinction": "Die Kontemplativen-Gruppe unterscheidet sich vom Seeker durch die Wissensorientierung und geistige Unabhängigkeit der 5.\n\nDer Seeker möchte vor allem verstehen, worauf er sich verlassen kann, und sucht nach Sicherheit und Bestätigung.\n\nDer Kontemplative möchte vor allem verstehen, wie die Welt und das eigene Innenleben funktionieren. Er sucht Antworten häufig durch Beobachtung, Nachdenken und selbstständige Wissensvertiefung, statt sich unmittelbar rückzuversichern.\n\nDie 4 möchte authentisch sein. Die 5 möchte verstehen und geistig unabhängig bleiben. Die 9 möchte Frieden und Gelassenheit bewahren.\n\nJe nach Reihenfolge entsteht daraus eine andere Persönlichkeit:\n• 4 zuerst: „Ich möchte meine eigene Identität und meine Gefühle tiefgehend verstehen.“\n• 5 zuerst: „Ich möchte die Zusammenhänge erkennen und mir ein unabhängiges Wissen aneignen.“\n• 9 zuerst: „Ich möchte inneren Frieden finden und meine Ruhe durch Verständnis und Abstand bewahren.“\n\nDer Kontemplative ist in seiner Grundstruktur ein intuitiver, wissbegieriger und toleranter Persönlichkeitstyp, dessen Individualität, Wissensorientierung und Friedenssehnsucht je nach Reihenfolge unterschiedlich miteinander verbunden werden.",
+  "orders_note": "Die Reihenfolge verändert nicht die drei vorhandenen Qualitäten, sondern ihre Hierarchie, Funktion und Ausdrucksform. Die zweite Zahl ist besonders wichtig, weil sie zeigt, welche Strategie der dominante Typ bevorzugt einsetzt. Die dritte Zahl wirkt als zusätzliche Färbung und beeinflusst, wie die beiden führenden Qualitäten nach außen ergänzt werden.",
+  "orders": {
+   "459": {
+    "name": "Tiefgründiger Kontemplativer",
+    "tag": "individualistisch, wissbegierig, sensibel und selbstreflektiert",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem ihre eigene Identität und emotionale Wahrheit verstehen. Die 5 hilft, diese Wahrheit geistig zu durchdringen. Die 9 sorgt dafür, dass die intensive Suche nicht zu anhaltender innerer Unruhe führt.",
+    "motto": "4 zuerst: „Ich möchte meine eigene Identität und meine Gefühle tiefgehend verstehen.“",
+    "second": "Individualität wird durch Wissen und Selbstreflexion vertieft",
+    "summary": "Individualität wird durch Wissen und Selbstreflexion vertieft und durch Friedenssehnsucht ausgeglichen.",
+    "text": "Die 4 steht an erster Stelle. Der Mensch möchte seine eigene Identität verstehen und sich als unverwechselbare Persönlichkeit erleben.\n\nDie 5 unterstützt dieses Streben durch Beobachtung, Nachdenken und Wissensvertiefung. Der Mensch versucht, seine Gefühle und Erfahrungen nicht nur zu erleben, sondern auch geistig zu durchdringen.\n\nDie 9 ergänzt diese intensive Selbstreflexion durch Friedenssehnsucht und Toleranz. Sie hilft, unterschiedliche Perspektiven anzunehmen und trotz innerer Komplexität eine gewisse Gelassenheit zu bewahren.",
+    "nuance": "Ein sensibler, introspektiver und wissbegieriger Mensch, der seine Individualität durch tiefes Nachdenken verstehen und in einer ruhigen, friedlichen Weise zum Ausdruck bringen möchte.",
+    "shadow": "Übermäßige Selbstreflexion, Rückzug und die Tendenz, Gefühle so lange innerlich zu bearbeiten, dass ihre Mitteilung nach außen immer schwieriger wird."
+   },
+   "495": {
+    "name": "Stiller Idealist",
+    "tag": "empfindsam, zurückhaltend, friedenssuchend und innerlich tiefgründig",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem ihre eigene Identität und emotionale Wahrheit verstehen. Die 5 hilft, diese Wahrheit geistig zu durchdringen. Die 9 sorgt dafür, dass die intensive Suche nicht zu anhaltender innerer Unruhe führt.",
+    "motto": "4 zuerst: „Ich möchte meine eigene Identität und meine Gefühle tiefgehend verstehen.“",
+    "second": "Individualität sucht zunächst Ruhe und harmonische Selbstannahme",
+    "summary": "Individualität sucht zunächst Ruhe und harmonische Selbstannahme und entfaltet sich anschließend durch geistigen Rückzug.",
+    "text": "Auch hier steht die 4 an erster Stelle. Individualität und emotionale Authentizität bilden den Ausgangspunkt.\n\nIm Unterschied zum 459 folgt jedoch die 9 vor der 5. Dadurch wird der Wunsch nach innerer Ruhe und harmonischer Selbstannahme stärker betont.\n\nDie Person möchte ihre eigene Identität verstehen, aber möglichst ohne anhaltende innere Unruhe. Die 5 ermöglicht anschließend den Rückzug in Gedanken, Wissen und stille Beobachtung.",
+    "nuance": "Ein empfindsamer, zurückhaltender und friedenssuchender Mensch, der seine Individualität in einer ruhigen, ungestörten Umgebung entfalten möchte.",
+    "shadow": "Selbstvergessenheit, stille Sehnsucht und die Tendenz, sich aus dem Leben zurückzuziehen, wenn emotionale oder zwischenmenschliche Anforderungen zu belastend werden."
+   },
+   "549": {
+    "name": "Wissbegieriger Individualist",
+    "tag": "unabhängig, analytisch, emotional und wissensorientiert",
+    "lead": "Kopfführend (5 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem verstehen, wie die Welt funktioniert und worin die Zusammenhänge bestehen. Die 4 verleiht der Suche Individualität und emotionale Bedeutung. Die 9 hilft, das gewonnene Wissen in einer gelassenen und friedlichen Weise zu integrieren.",
+    "motto": "5 zuerst: „Ich möchte die Zusammenhänge erkennen und mir ein unabhängiges Wissen aneignen.“",
+    "second": "Wissenssuche erhält emotionale Tiefe und persönliche Bedeutung",
+    "summary": "Wissen wird durch emotionale Tiefe und persönliche Bedeutung ergänzt.",
+    "text": "Die 5 steht an erster Stelle. Der Mensch sucht zunächst nach Wissen, Verständnis und geistiger Unabhängigkeit.\n\nDie 4 an zweiter Stelle verleiht dieser Wissenssuche eine persönliche und emotionale Tiefe. Die Person möchte nicht nur objektive Informationen sammeln, sondern auch verstehen, was diese für ihr eigenes Erleben und ihre Identität bedeuten.\n\nDie 9 ergänzt diese Ausrichtung durch Toleranz und Friedenssehnsucht. Sie ermöglicht es, unterschiedliche Sichtweisen zu akzeptieren und sich nicht in jedem Widerspruch persönlich herausgefordert zu fühlen.",
+    "nuance": "Ein unabhängiger, tiefgründiger und sensibler Mensch, der Wissen sucht, um die Welt und seine eigene Individualität besser zu verstehen.",
+    "shadow": "Übermäßige Analyse, geistiger Rückzug und die Tendenz, persönliche Gefühle zunächst zu beobachten und zu erklären, anstatt sie unmittelbar auszudrücken."
+   },
+   "594": {
+    "name": "Friedensorientierter Beobachter",
+    "tag": "ruhig, tolerant, zurückgezogen und verständnisorientiert",
+    "lead": "Kopfführend (5 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem verstehen, wie die Welt funktioniert und worin die Zusammenhänge bestehen. Die 4 verleiht der Suche Individualität und emotionale Bedeutung. Die 9 hilft, das gewonnene Wissen in einer gelassenen und friedlichen Weise zu integrieren.",
+    "motto": "5 zuerst: „Ich möchte die Zusammenhänge erkennen und mir ein unabhängiges Wissen aneignen.“",
+    "second": "Wissenssuche wird durch Ruhe, Toleranz und Distanz reguliert",
+    "summary": "Wissen wird durch Ruhe, Distanz und Toleranz angestrebt.",
+    "text": "Die 5 führt und sucht nach Verständnis, Wissen und geistiger Unabhängigkeit.\n\nDie 9 steht an zweiter Stelle und beeinflusst die Art, wie diese Wissenssuche gestaltet wird. Die Person möchte möglichst in Ruhe beobachten, nachdenken und unterschiedliche Perspektiven verstehen, ohne sich in Konflikte oder emotionale Unruhe verwickeln zu lassen.\n\nDie 4 an dritter Stelle bringt eine persönliche und emotionale Färbung ein. Sie sorgt dafür, dass hinter der sachlichen oder zurückhaltenden Haltung ein individuelles Innenleben und ein Bedürfnis nach Authentizität bestehen.",
+    "nuance": "Ein ruhiger, unabhängiger und toleranter Mensch, der Wissen und Verständnis sucht, dabei aber seine innere Ruhe und persönliche Distanz bewahren möchte.",
+    "shadow": "Abschirmung, Konfliktvermeidung und die Tendenz, sich emotional zu distanzieren, wenn die eigene Ruhe oder Unabhängigkeit gefährdet erscheint."
+   },
+   "945": {
+    "name": "Stiller Poet",
+    "tag": "gelassen, feinfühlig, authentisch und kontemplativ",
+    "lead": "Bauchführend (9 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem innere Ruhe und Verbindung bewahren. Die 4 bringt persönliche Tiefe ein, während die 5 hilft, durch Abstand und Verständnis die eigene Ruhe zu erhalten.",
+    "motto": "9 zuerst: „Ich möchte inneren Frieden finden und meine Ruhe durch Verständnis und Abstand bewahren.“",
+    "second": "Friedenssehnsucht wird durch Individualität und emotionale Tiefe geprägt",
+    "summary": "Frieden wird durch emotionale Authentizität und anschließend durch Wissen und Beobachtung ergänzt.",
+    "text": "Die 9 steht an erster Stelle. Das grundlegende Bedürfnis ist innerer Frieden, Gelassenheit und eine möglichst ungestörte Verbindung zur Umwelt.\n\nDie 4 an zweiter Stelle verleiht dieser Friedenssehnsucht eine persönliche und emotionale Tiefe. Der Mensch möchte nicht einfach angepasst oder unauffällig sein, sondern sich auf eine stille, authentische Weise selbst erleben.\n\nDie 5 ergänzt diese Ausrichtung durch Beobachtung und Wissensorientierung. Sie ermöglicht es, sich zurückzuziehen, nachzudenken und die eigene Innenwelt besser zu verstehen.",
+    "nuance": "Ein ruhiger, feinfühliger und poetischer Mensch, der inneren Frieden mit persönlicher Tiefe und geistiger Unabhängigkeit verbindet.",
+    "shadow": "Stiller Rückzug, Selbstvergessenheit und die Tendenz, eigene Bedürfnisse zugunsten von Harmonie und innerer Ruhe zu übergehen."
+   },
+   "954": {
+    "name": "Zurückgezogener Friedenssucher",
+    "tag": "ruhig, geistig unabhängig, zurückhaltend und selbstreflektiert",
+    "lead": "Bauchführend (9 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem innere Ruhe und Verbindung bewahren. Die 4 bringt persönliche Tiefe ein, während die 5 hilft, durch Abstand und Verständnis die eigene Ruhe zu erhalten.",
+    "motto": "9 zuerst: „Ich möchte inneren Frieden finden und meine Ruhe durch Verständnis und Abstand bewahren.“",
+    "second": "Friedenssehnsucht wird durch geistige Unabhängigkeit und Rückzug unterstützt",
+    "summary": "Frieden wird zuerst durch geistige Unabhängigkeit und Rückzug abgesichert und erhält anschließend eine individuelle Färbung.",
+    "text": "Die 9 bildet das Zentrum. Der Mensch möchte einen Zustand innerer Ruhe und äußerer Harmonie erreichen.\n\nDie 5 steht an zweiter Stelle und unterstützt diese Ruhe durch geistige Unabhängigkeit, Beobachtung und Rückzug. Die Person möchte möglichst wenig durch äußere Anforderungen oder emotionale Überlastung gestört werden.\n\nDie 4 an dritter Stelle verleiht dem Ganzen eine individuelle und emotionale Färbung. Sie bringt eine stille Sehnsucht nach Authentizität und persönlicher Bedeutung ein.",
+    "nuance": "Ein gelassener, zurückhaltender und geistig unabhängiger Mensch, der inneren Frieden durch Abstand, Wissen und ein tiefes Verständnis seiner selbst sucht.",
+    "shadow": "Übermäßige Abschirmung, Passivität und die Tendenz, sich so weit zurückzuziehen, dass persönliche Wünsche und Gefühle kaum noch mit anderen geteilt werden."
+   }
+  }
  },
  "468": {
   "name": "Wahrheitsverkünder",
