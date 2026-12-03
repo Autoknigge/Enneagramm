@@ -6,6 +6,6 @@ jobs:
     steps:
       - name: Neueste stabile Versionen
         run: |
-          echo "AGP:"; curl -sL https://dl.google.com/android/maven2/com/android/tools/build/gradle/maven-metadata.xml | grep -o '<version>[^<]*' | sed 's/<version>//' | grep -v 'alpha\|beta\|rc' | tail -6
-          echo "KGP:"; curl -sL https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/maven-metadata.xml | grep -o '<version>[^<]*' | sed 's/<version>//' | grep -v -- '-' | tail -4
+          echo "AGP:"; curl -sL https://dl.google.com/android/maven2/com/android/tools/build/gradle/maven-metadata.xml | grep -o '<version>[^<]*' | sed 's/<version>//' | grep -v 'alpha\|beta\|rc' | grep -E "^(8\.1[1-9]|9\.[0-2])" | tail -30
+          echo "KGP:"; curl -sL https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/maven-metadata.xml | grep -o '<version>[^<]*' | sed 's/<version>//' | grep -v -- '-' | grep -E "^2\.[123]\." | tail -25
           echo "Gradle:"; curl -s https://services.gradle.org/versions/current | grep '"version"'
