@@ -19,6 +19,9 @@ val admobInterstitialId: String =
     (project.findProperty("ADMOB_INTERSTITIAL_ID") as String?)?.takeIf { it.isNotBlank() }
         ?: "ca-app-pub-7178658520690671/6436820256"
 
+// Parallele Test-Fassung: mit -PTEST_SUFFIX=.tritype entsteht eine eigene App neben der Play-Version.
+val testSuffix: String = (project.findProperty("TEST_SUFFIX") as String?)?.takeIf { it.isNotBlank() } ?: ""
+
 val ksFile = project.findProperty("KEYSTORE_FILE") as String?
 val ksPassword = project.findProperty("KEYSTORE_PASSWORD") as String?
 val ksAlias = project.findProperty("KEY_ALIAS") as String?
@@ -31,7 +34,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "de.autoknigge.enneagramm"
+        applicationId = "de.autoknigge.enneagramm$testSuffix"
         minSdk = 29
         targetSdk = 36
         // Version zählt mit jedem Commit auf main: 1.0, 1.1 … 1.9, 2.0 (Play Store verlangt steigende Codes).
@@ -44,6 +47,7 @@ android {
         versionName = "${1 + step / 10}.${step % 10}"
 
         manifestPlaceholders["admobAppId"] = admobAppId
+        manifestPlaceholders["appLabel"] = if (testSuffix.isEmpty()) "@string/app_name" else "Matrix Tritype-Test"
         buildConfigField("String", "ADMOB_BANNER_ID", "\"$admobBannerId\"")
         buildConfigField("String", "ADMOB_OPEN_ID", "\"$admobOpenId\"")
         buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"$admobInterstitialId\"")

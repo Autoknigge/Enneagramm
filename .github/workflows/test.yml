@@ -1,0 +1,57 @@
+name: Test-Fassung (parallel zur Play-Version)
+
+# Baut die App mit eigener Kennung (de.autoknigge.enneagramm.tritype), damit sie neben der Play-Version installiert werden kann.
+# Mit Googles Test-Anzeigen, ohne Einfluss auf das Werbekonto. Manuell starten: Actions -> diesen Workflow -> Run workflow.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      KS_PW: ${{ secrets.KEYSTORE_PASSWORD }}
+      KS_ALIAS: ${{ secrets.KEY_ALIAS }}
+      KS_KEY_PW: ${{ secrets.KEY_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: "8.14.3"
+
+      - name: Keystore bereitstellen
+        run: printf '%s' "${{ secrets.KEYSTORE_BASE64 }}" | tr -cd 'A-Za-z0-9+/=' | base64 -d > "$RUNNER_TEMP/release.jks"
+
+      - name: Test-APK bauen
+        run: |
+          KS_PW_C="$(printf '%s' "$KS_PW" | tr -d '\r\n' | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
+          KS_ALIAS_C="$(printf '%s' "$KS_ALIAS" | tr -d '\r\n' | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
+          KS_KEY_PW_C="$(printf '%s' "$KS_KEY_PW" | tr -d '\r\n' | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
+          gradle assembleRelease --no-daemon \
+            -PTEST_SUFFIX=.tritype \
+            -PADMOB_APP_ID=ca-app-pub-3940256099942544~3347511713 \
+            -PADMOB_BANNER_ID=ca-app-pub-3940256099942544/9214589741 \
+            -PADMOB_OPEN_ID=ca-app-pub-3940256099942544/9257395921 \
+            -PADMOB_INTERSTITIAL_ID=ca-app-pub-3940256099942544/1033173712 \
+            -PKEYSTORE_FILE="$RUNNER_TEMP/release.jks" \
+            -PKEYSTORE_PASSWORD="$KS_PW_C" \
+            -PKEY_ALIAS="$KS_ALIAS_C" \
+            -PKEY_PASSWORD="$KS_KEY_PW_C"
+
+      - name: Als Release "tritype-test" ablegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk Enneagramm-Tritype-Test.apk
+          gh release delete tritype-test --yes --cleanup-tag 2>/dev/null || true
+          gh release create tritype-test Enneagramm-Tritype-Test.apk --prerelease --title "Matrix Tritype-Test (parallel zur Play-Version)" --notes "Eigene App (de.autoknigge.enneagramm.tritype) mit Test-Anzeigen. Kann neben der Play-Version installiert werden. Aus Commit ${{ github.sha }}" --target "${{ github.sha }}"
