@@ -241,7 +241,190 @@ class MainActivity : AppCompatActivity() {
             c.addView(bigButton("📑", "Inhalt", "Kapitel und Abschnitte") { push { showHome() }; showToc() }, lp(10))
             c.addView(bigButton("🔎", "Suche", "Begriffe im ganzen Buch finden") { push { showHome() }; showSearch() }, lp(10))
             c.addView(bigButton("🔖", "Lesezeichen", "${bookmarks().size} gesetzt") { push { showHome() }; showBookmarks() }, lp(10))
+            c.addView(bigButton("🔺", "Tritype", "Drei Zahlen nachschlagen oder im Test finden") { push { showHome() }; showTritypeHome() }, lp(10))
             c.addView(bigButton("ℹ️", "Info", "Hinweise zum Buch und zur App") { push { showHome() }; showInfo() }, lp(10))
+        })
+    }
+
+    // ------------------------------------------------------------------ Tritype
+
+    private fun triChip(label: String, on: Boolean, click: () -> Unit): TextView = text(label, 14f, INK).apply {
+        setPadding(dp(8), dp(10), dp(8), dp(10)); gravity = Gravity.CENTER; isClickable = true
+        background = if (on) card(Color.parseColor("#3C3A1F"), GOLD) else card()
+        setOnClickListener { click() }
+    }
+
+    private fun showTritypeHome() {
+        back.clear(); push { showHome() }
+        screen("Tritype", { showHome() }, { c ->
+            c.addView(text("Der Tritype besteht aus drei Zahlen, je eine aus Herz (2, 3, 4), Kopf (5, 6, 7) und Bauch (8, 9, 1). Die Reihenfolge zeigt, welches Zentrum zuerst reagiert. Das ist eine Orientierung und keine Diagnose.", 13f, DIM), lp(4))
+            c.addView(bigButton("🔎", "Nachschlagen", "Du kennst deine drei Zahlen") { push { showTritypeHome() }; showTritypeLookup() }, lp(16))
+            c.addView(bigButton("🧭", "Tritype-Test", "Etwa 5 Minuten, ich finde deine drei Zahlen") { push { showTritypeHome() }; triSel.clear(); showTritypeTest(0) }, lp(10))
+            val last = prefs.getString("tri_last", "") ?: ""
+            Tritype.parse(last)?.let { d -> c.addView(bigButton("💾", "Letztes Ergebnis", d.joinToString("")) { push { showTritypeHome() }; showTritypeResult(d) }, lp(10)) }
+            c.addView(text("Konzept und Gruppennamen: Katherine Fauvre (Tritype ist eine eingetragene Marke von ihr). Diese App ist nicht mit ihr verbunden. Die Texte sind in eigenen Worten formuliert.", 11f, DIM), lp(22))
+        })
+    }
+
+    private fun showTritypeLookup() {
+        back.clear(); push { showTritypeHome() }
+        val pick = intArrayOf(0, 0, 0)
+        screen("Tritype nachschlagen", { showTritypeHome() }, { c ->
+            c.addView(text("Wähle aus jedem Zentrum eine Zahl und dann die Reihenfolge.", 13f, DIM), lp(4))
+            val box = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            c.addView(box, lp(0))
+            var order = ArrayList<Int>()
+            fun render() {
+                box.removeAllViews()
+                for ((ci, center) in Tritype.CENTERS.withIndex()) {
+                    box.addView(text("${center.name} · ${center.sub}", 13f, GOLD, true), lp(14))
+                    val line = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                    for ((k, t) in center.types.withIndex()) {
+                        line.addView(triChip("$t\n${Tritype.NAMES[t]}", pick[ci] == t) {
+                            pick[ci] = t; order = ArrayList(order.filter { o -> Tritype.centerIndex(o) != ci }); render()
+                        }, LinearLayout.LayoutParams(0, WRAP, 1f).apply { if (k > 0) leftMargin = dp(6) })
+                    }
+                    box.addView(line, lp(6))
+                }
+                if (pick.all { it > 0 }) {
+                    box.addView(text("Reihenfolge: tippe die Zahlen nacheinander an, zuerst die wichtigste", 13f, GOLD, true), lp(18))
+                    val line = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                    for ((k, t) in pick.withIndex()) {
+                        val pos = order.indexOf(t)
+                        line.addView(triChip(if (pos >= 0) "${pos + 1}.  $t" else "$t", pos >= 0) {
+                            if (pos >= 0) order.remove(t) else order.add(t)
+                            render()
+                        }, LinearLayout.LayoutParams(0, WRAP, 1f).apply { if (k > 0) leftMargin = dp(6) })
+                    }
+                    box.addView(line, lp(6))
+                    val ready = order.size == 3
+                    box.addView(bigButton("📖", "Anzeigen", if (ready) order.joinToString("") else "Bitte alle drei Zahlen in eine Reihenfolge bringen") {
+                        if (!ready) android.widget.Toast.makeText(this@MainActivity, "Bitte die Reihenfolge festlegen.", android.widget.Toast.LENGTH_SHORT).show()
+                        else { push { showTritypeLookup() }; showTritypeResult(order.toList()) }
+                    }, lp(20))
+                }
+            }
+            render()
+        })
+    }
+
+    /** Test: je Zentrum Aussagen ankreuzen; die Zahl mit den meisten Treffern gewinnt. Danach die Reihenfolge. */
+    private val triSel = HashMap<Int, MutableSet<Int>>()      // Zahl -> angekreuzte Aussagen
+    private val triPick = intArrayOf(0, 0, 0)                 // gewählte Zahl je Zentrum
+    private val triOrder = ArrayList<Int>()                   // Reihenfolge nach Zentrum-Index
+
+    private fun showTritypeTest(step: Int) {
+        back.clear()
+        if (step == 0) { triPick.fill(0); triOrder.clear() }
+        if (step == 3) triOrder.clear()
+        push { if (step == 0) showTritypeHome() else showTritypeTest(step - 1) }
+        when {
+            step in 0..2 -> showTritypeCenter(step)
+            else -> showTritypeOrder(step - 3)
+        }
+    }
+
+    private fun showTritypeCenter(ci: Int) {
+        val center = Tritype.CENTERS[ci]
+        val sel = HashMap<Int, MutableSet<Int>>()
+        for (t in center.types) sel[t] = triSel.getOrPut(t) { mutableSetOf() }
+        screen("${center.name} (${ci + 1} von 3)", { if (ci == 0) showTritypeHome() else showTritypeTest(ci - 1) }, { c ->
+            c.addView(text("Tippe alles an, was auf dich zutrifft. Es gibt keine falschen Antworten. Denk an dich, wie du meistens bist, nicht an Ausnahmen.", 13f, DIM), lp(4))
+            for (t in center.types) {
+                c.addView(text("$t · ${Tritype.NAMES[t]}", 12f, GOLD, true), lp(16))
+                val views = ArrayList<Pair<Int, TextView>>()
+                fun restyle() { for ((i, v) in views) v.background = if (sel[t]!!.contains(i)) card(Color.parseColor("#3C3A1F"), GOLD) else card() }
+                for ((i, s) in Tritype.STATEMENTS.getValue(t).withIndex()) {
+                    val v = text(s, 15f, INK).apply {
+                        setPadding(dp(14), dp(11), dp(14), dp(11)); isClickable = true
+                        setOnClickListener { if (!sel[t]!!.add(i)) sel[t]!!.remove(i); restyle() }
+                    }
+                    views.add(i to v); c.addView(v, lp(8))
+                }
+                restyle()
+            }
+            c.addView(bigButton("➡️", "Weiter", "") {
+                val score = center.types.associateWith { sel[it]!!.size }
+                val best = score.values.maxOrNull() ?: 0
+                val tied = score.filter { it.value == best }.keys.toList()
+                if (tied.size == 1) { triPick[ci] = tied[0]; showTritypeTest(ci + 1) }
+                else showTritypeTie(ci, tied)
+            }, lp(22))
+        })
+    }
+
+    private fun showTritypeTie(ci: Int, tied: List<Int>) {
+        back.clear(); push { showTritypeCenter(ci) }
+        screen("${Tritype.CENTERS[ci].name}: Entscheidung", { showTritypeCenter(ci) }, { c ->
+            c.addView(text("Zwei oder mehr Gruppen passen gleich gut. Welche trifft dich im Kern am ehesten?", 14f, INK), lp(6))
+            for (t in tied) {
+                c.addView(bigButton("$t", Tritype.NAMES.getValue(t), Tritype.SHORT.getValue(t)) {
+                    triPick[ci] = t; showTritypeTest(ci + 1)
+                }, lp(10))
+            }
+        })
+    }
+
+    private fun showTritypeOrder(n: Int) {
+        // n = 0: erste Reaktion, n = 1: zweite Reaktion (aus den zwei übrigen), danach Ergebnis
+        val left = (0..2).filter { it !in triOrder }
+        if (left.size == 1) {
+            triOrder.add(left[0])
+            val d = triOrder.map { triPick[it] }
+            prefs.edit().putString("tri_last", d.joinToString("")).apply()
+            showTritypeResult(d)
+            return
+        }
+        screen(if (n == 0) "Reihenfolge (1 von 2)" else "Reihenfolge (2 von 2)", {
+            if (triOrder.isNotEmpty()) { triOrder.removeAt(triOrder.size - 1) ; showTritypeOrder(0) } else showTritypeTest(2)
+        }, { c ->
+            c.addView(text(if (n == 0) "Wenn etwas Wichtiges schiefgeht: Was geschieht bei dir zuerst?" else "Und was kommt als Zweites?", 15f, INK, true), lp(6))
+            for (ci in left) {
+                c.addView(bigButton("${triPick[ci]}", Tritype.FIRST_REACTION[ci], "") {
+                    triOrder.add(ci); showTritypeOrder(n + 1)
+                }, lp(10))
+            }
+        })
+    }
+
+    private fun showTritypeResult(d: List<Int>) {
+        back.clear(); push { showTritypeHome() }
+        screen("Dein Tritype ${d.joinToString("")}", { showTritypeHome() }, { c ->
+            val grp = Tritype.group(this, d)
+            c.addView(text(d.joinToString(" – "), 34f, GOLD, true).apply { gravity = Gravity.CENTER }, lp(10))
+            if (grp != null) c.addView(text(grp.name, 18f, INK, true).apply { gravity = Gravity.CENTER }, lp(2))
+            for (t in d) {
+                val ci = Tritype.centerIndex(t)
+                c.addView(LinearLayout(this).apply {
+                    orientation = LinearLayout.VERTICAL; background = card(); setPadding(dp(14), dp(10), dp(14), dp(10))
+                    addView(text("$t · ${Tritype.NAMES[t]}  (${Tritype.CENTERS[ci].name})", 15f, INK, true))
+                    addView(text(Tritype.SHORT.getValue(t), 13f, DIM))
+                }, lp(8))
+            }
+            if (grp != null) {
+                c.addView(text("Die Gruppe", 13f, GOLD, true), lp(18))
+                c.addView(text(grp.text, 15f, INK), lp(4))
+            } else {
+                c.addView(text("Zu dieser Gruppe (${Tritype.key(d)}) ist noch kein Text hinterlegt. Die drei Zahlen oben beschreiben ihre Bausteine.", 13f, DIM), lp(18))
+            }
+            val (flow, perPos) = Tritype.nuance(d)
+            c.addView(text("Was deine Reihenfolge ändert", 13f, GOLD, true), lp(18))
+            c.addView(text(flow, 14f, INK), lp(4))
+            for ((i, line) in perPos.withIndex()) c.addView(text("${i + 1}. Zahl ${d[i]}: $line", 13f, DIM), lp(6))
+            c.addView(text("Das ist eine allgemeine Deutung nach dem Muster Herz, Kopf, Bauch und gilt für jede Gruppe. Der Gruppentext oben beschreibt die Gruppe als Ganzes.", 11f, DIM), lp(8))
+            c.addView(text("Die sechs Reihenfolgen dieser Gruppe (antippen)", 13f, GOLD, true), lp(18))
+            val os = Tritype.orders(d)
+            for (rowStart in 0..3 step 3) {
+                val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                for (k in 0..2) {
+                    val o = os[rowStart + k]
+                    row.addView(triChip(o, o == d.joinToString("")) {
+                        showTritypeResult(o.map { it - '0' })
+                    }, LinearLayout.LayoutParams(0, WRAP, 1f).apply { if (k > 0) leftMargin = dp(6) })
+                }
+                c.addView(row, lp(6))
+            }
+            c.addView(text("Orientierung, keine Diagnose. Der Haupttyp und der Untertyp bleiben in der Regel wichtiger als der Tritype.", 11f, DIM), lp(10))
         })
     }
 
