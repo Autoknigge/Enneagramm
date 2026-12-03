@@ -105,6 +105,39 @@
  },
  "479": {
   "name": "Gentle Spirit",
-  "text": "Optimistisch, verträumt und poetisch. Andere erleben dich sanft und warmherzig. Verletzungen und Schwermut hältst du lieber verborgen, aus Sorge, abgelehnt zu werden, und suchst nach einem Sinn für dein Leiden; Heilendes und Kreatives ziehen dich an."
+  "text": "Optimistisch, verträumt und poetisch. Andere erleben dich sanft und warmherzig. Verletzungen und Schwermut hältst du lieber verborgen, aus Sorge, abgelehnt zu werden, und suchst nach einem Sinn für dein Leiden; Heilendes und Kreatives ziehen dich an.",
+  "orders": {
+   "479": {
+    "name": "Poetischer Visionär",
+    "text": "Identität und Sehnsucht stehen im Vordergrund. Die 7 eröffnet Möglichkeiten, die 9 bewahrt den inneren Frieden.",
+    "shadow": "Idealisierung, Sehnsucht nach einem anderen Leben und das Verbergen von Schmerz hinter Hoffnung."
+   },
+   "497": {
+    "name": "Empfindsamer Idealist",
+    "text": "Wie beim 479 führt die 4, aber die 9 kommt vor der 7. Das Bedürfnis nach Ruhe und Angenommensein wiegt stärker; die 7 dient eher als Ausweg aus belastenden Gefühlen. Ein sensibler, zurückhaltender Mensch, der sich nach einer harmonischen Welt sehnt und Unangenehmes lieber in eine hoffnungsvolle Vorstellung verwandelt.",
+    "shadow": "Rückzug, Resignation und das Vermeiden emotionaler Konfrontationen."
+   },
+   "749": {
+    "name": "Begeisterter Träumer",
+    "text": "Die 7 führt: Möglichkeiten, Inspiration und gute Erfahrungen. Die 4 gibt der Begeisterung Tiefe, Originalität und eine persönliche Note, die 9 macht sie sanfter und weniger konfrontativ. Ein lebensfroher, fantasievoller Mensch, der das Besondere sucht.",
+    "shadow": "Flucht in Fantasien, wechselhafte Gefühle und die Neigung, schöne Möglichkeiten an die Stelle der unangenehmen Wirklichkeit zu setzen."
+   },
+   "794": {
+    "name": "Sanfter Abenteurer",
+    "text": "Auch hier führt die 7, aber die 9 steht vor der 4. Du suchst Freiheit und gute Erfahrungen, willst dabei aber möglichst wenig Unruhe erzeugen. Die 4 zeigt sich eher als persönliche Note, Kreativität oder gefühlvolle Vertiefung.",
+    "shadow": "Konfliktvermeidung, Aufschieben und das Ausweichen vor unangenehmen Entscheidungen."
+   },
+   "947": {
+    "name": "Friedvoller Poet",
+    "text": "Die 9 führt: Das Grundbedürfnis ist Harmonie, innerer und äußerer Frieden. Die 4 bringt emotionale und ästhetische Feinfühligkeit, die 7 Hoffnung und Leichtigkeit. Ruhig, verständnisvoll und feinfühlig; von Kunst, Natur, Musik und menschlicher Wärme berührt.",
+    "shadow": "Selbstvergessenheit, stille Sehnsucht und das Zurückstellen eigener Wünsche zugunsten des Friedens."
+   },
+   "974": {
+    "name": "Entspannter Idealist",
+    "text": "Die 9 führt, und die 7 steht vor der 4. Das wirkt leichter, optimistischer und weniger melancholisch als 947. Die 7 hält den ruhigen Lebensfluss mit Ideen, Humor und Möglichkeiten lebendig, die 4 gibt ihm persönliche Tiefe. Gelassen und freundlich, ohne sich in Schmerz oder Selbstanalyse zu verlieren.",
+    "shadow": "Verdrängung, Ablenkung und das Überspielen eigener emotionaler Bedürfnisse."
+   }
+  },
+  "orders_note": "Die Reihenfolge ändert nicht die drei Qualitäten (4, 7, 9), sondern ihre Gewichtung, Aufgabe und Ausdrucksform. Es sind keine sechs verschiedenen Persönlichkeiten, sondern sechs Ausprägungen desselben Grundmusters. Deutungsvorschlag, keine offizielle Typenlehre."
  }
 }

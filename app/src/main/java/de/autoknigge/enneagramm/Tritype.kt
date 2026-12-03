@@ -127,6 +127,20 @@ object Tritype {
         return Group(o.optString("name"), o.optString("text"))
     }
 
+    class Variant(val name: String, val text: String, val shadow: String)
+
+    /** Ausformulierte Variante einer Reihenfolge, falls für die Gruppe vorhanden (zurzeit nur 479). */
+    fun variant(ctx: Context, d: List<Int>): Variant? {
+        val all: JSONObject = cache ?: loadAll(ctx).also { cache = it }
+        val v = all.optJSONObject(key(d))?.optJSONObject("orders")?.optJSONObject(d.joinToString("")) ?: return null
+        return Variant(v.optString("name"), v.optString("text"), v.optString("shadow"))
+    }
+
+    fun ordersNote(ctx: Context, d: List<Int>): String {
+        val all: JSONObject = cache ?: loadAll(ctx).also { cache = it }
+        return all.optJSONObject(key(d))?.optString("orders_note") ?: ""
+    }
+
     /** Alle sechs Reihenfolgen einer Gruppe, z. B. 468, 486, 648, 684, 846, 864. */
     fun orders(d: List<Int>): List<String> {
         val s = d.sorted()

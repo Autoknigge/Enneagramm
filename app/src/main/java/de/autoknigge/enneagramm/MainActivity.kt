@@ -407,11 +407,19 @@ class MainActivity : AppCompatActivity() {
             } else {
                 c.addView(text("Zu dieser Gruppe (${Tritype.key(d)}) ist noch kein Text hinterlegt. Die drei Zahlen oben beschreiben ihre Bausteine.", 13f, DIM), lp(18))
             }
+            val variant = Tritype.variant(this, d)
+            if (variant != null) {
+                c.addView(text("Deine Variante: ${variant.name}", 15f, GOLD, true), lp(18))
+                c.addView(text(variant.text, 15f, INK), lp(4))
+                if (variant.shadow.isNotEmpty()) c.addView(text("Schattenseite: ${variant.shadow}", 13f, DIM), lp(6))
+                val on = Tritype.ordersNote(this, d)
+                if (on.isNotEmpty()) c.addView(text(on, 11f, DIM), lp(6))
+            }
             val (flow, perPos) = Tritype.nuance(d)
             c.addView(text("Was deine Reihenfolge ändert", 13f, GOLD, true), lp(18))
             c.addView(text(flow, 14f, INK), lp(4))
             for ((i, line) in perPos.withIndex()) c.addView(text("${i + 1}. Zahl ${d[i]}: $line", 13f, DIM), lp(6))
-            c.addView(text("Das ist eine allgemeine Deutung nach dem Muster Herz, Kopf, Bauch und gilt für jede Gruppe. Der Gruppentext oben beschreibt die Gruppe als Ganzes.", 11f, DIM), lp(8))
+            c.addView(text("Die erste Zahl prägt die Grundidentität und das bevorzugte Erleben, die zweite beeinflusst, wie du deine Bedürfnisse verfolgst, die dritte wirkt als ergänzende Strategie oder Hintergrundtendenz. Das ist eine allgemeine Deutung nach dem Muster Herz, Kopf, Bauch und gilt für jede Gruppe, keine offizielle Typenlehre.", 11f, DIM), lp(8))
             c.addView(text("Die sechs Reihenfolgen dieser Gruppe (antippen)", 13f, GOLD, true), lp(18))
             val os = Tritype.orders(d)
             for (rowStart in 0..3 step 3) {
