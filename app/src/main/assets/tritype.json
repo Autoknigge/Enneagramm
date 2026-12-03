@@ -83,7 +83,7 @@
   "directions": "Die erste Zahl zeigt innerhalb dieses Arbeitsmodells, welche Grundausrichtung den stärksten Einfluss auf die Persönlichkeit hat.\n\n3 zuerst – 378 und 387: Der erfolgsorientierte Macher\nLeistung, Anerkennung und das Erreichen anspruchsvoller Ziele stehen im Vordergrund. Innovation und Durchsetzungskraft werden eingesetzt, um Erfolge zu verwirklichen und die eigene Position zu stärken.\n• 378: Erfolg durch Innovation und entschlossenes Handeln.\n• 387: Erfolg durch Kontrolle, Durchsetzung und strategische Flexibilität.\n\n7 zuerst – 738 und 783: Der visionäre Mover\nMöglichkeiten, Freiheit und Innovation stehen im Vordergrund. Erfolg und Durchsetzungskraft unterstützen den Wunsch, neue Wege zu erschließen und eigene Vorstellungen zu verwirklichen.\n• 738: Innovation durch Leistung und Zielorientierung.\n• 783: Innovation durch Unabhängigkeit und Durchsetzungskraft.\n\n8 zuerst – 837 und 873: Der durchsetzungsstarke Shaker\nSelbstbestimmung, Einfluss und Handlungsfähigkeit stehen im Vordergrund. Leistung und Innovation ergänzen den Willen, die eigene Umgebung aktiv zu gestalten.\n• 837: Durchsetzung durch Leistung und strategische Zielorientierung.\n• 873: Durchsetzung durch Freiheit, Innovation und Unternehmungsgeist.\n\nDie zweite Zahl beschreibt in diesem Arbeitsmodell, wodurch die dominante Ausrichtung besonders geprägt wird:\n• 3 – Erfolg und Anerkennung: zielorientiert, leistungsbewusst, effizient.\n• 7 – Möglichkeiten und Innovation: begeistert, kreativ, zukunftsorientiert.\n• 8 – Durchsetzung und Kontrolle: entschlossen, direkt, unabhängig.\n\nDie Reihenfolge entscheidet darüber, ob die Persönlichkeit eher durch Leistungsstreben, Innovationsdrang oder Durchsetzungskraft geprägt wird.",
   "distinction": "Alle sechs Varianten verbindet der Wunsch, etwas zu bewegen, Hindernisse zu überwinden und eigene Vorstellungen erfolgreich umzusetzen. Der Unterschied liegt darin, welche Kraft dabei zuerst wirkt:\n• 378: Ich möchte erfolgreich sein, neue Möglichkeiten erkennen und meine Ziele entschlossen verwirklichen.\n• 387: Ich möchte erfolgreich sein, die Kontrolle behalten und meinen Weg selbst bestimmen.\n• 738: Ich möchte neue Möglichkeiten erschließen, etwas erreichen und Veränderungen vorantreiben.\n• 783: Ich möchte frei und unabhängig handeln, mich durchsetzen und sichtbare Erfolge erzielen.\n• 837: Ich möchte Einfluss nehmen, Leistung erbringen und meine Ziele konsequent erreichen.\n• 873: Ich möchte unabhängig bleiben, neue Wege eröffnen und die Dinge selbst in Bewegung setzen.\n\nDie drei Leitsätze:\n• 3 zuerst: „Ich möchte erfolgreich sein, meine Möglichkeiten nutzen und meine Ziele konsequent verwirklichen.“\n• 7 zuerst: „Ich möchte neue Wege entdecken, unabhängig handeln und Veränderungen in Gang setzen.“\n• 8 zuerst: „Ich möchte selbst bestimmen, Einfluss nehmen und meine Vorstellungen kraftvoll durchsetzen.“",
   "closing": "Die Mover-Shaker-Tritype® verbindet Ehrgeiz, Innovationskraft und Durchsetzungsstärke. Sie steht für eine dynamische, unternehmerische und handlungsorientierte Persönlichkeit, die Chancen erkennt, Entscheidungen trifft und Veränderungen aktiv gestaltet.\n\nIhr besonderes Talent liegt darin, Visionen nicht nur zu entwickeln, sondern sie mit Energie, Entschlossenheit und strategischem Geschick in die Realität umzusetzen.\n\nDie zentrale Entwicklungsaufgabe besteht darin, neben dem Streben nach Erfolg, Freiheit und Einfluss auch Geduld, Reflexion und Rücksichtnahme zu entwickeln. Nicht jede Herausforderung muss zum Wettbewerb werden, nicht jede Idee sofort umgesetzt und nicht jede Entscheidung allein getroffen werden.\n\nDer Mover-Shaker möchte nicht darauf warten, dass sich etwas verändert. Er will selbst die Bewegung auslösen, Hindernisse überwinden und aus Möglichkeiten konkrete Erfolge machen.",
-  "orders_note": "Die erste Zahl zeigt innerhalb dieses Arbeitsmodells die Grundausrichtung, die zweite, wodurch sie besonders geprägt wird, die dritte ergänzt sie. Das ist ein Arbeitsmodell, keine offizielle Typenlehre.",
+  "orders_note": "Die erste Zahl zeigt innerhalb dieses Arbeitsmodells die Grundausrichtung, die zweite, wodurch sie besonders geprägt wird, die dritte ergänzt sie. Das ist ein Arbeitsmodell, keine offizielle Typenlehre. Die Nuancierungen („Ein … Mensch, der …“) hat Claude aus den vorhandenen Texten abgeleitet und ergänzt; sie stammen nicht aus Marcs Vorlage und sind zu prüfen.",
   "orders": {
    "378": {
     "name": "Dynamischer Unternehmer",
@@ -95,7 +95,7 @@
     "summary": "Erfolg durch Innovation und Durchsetzung.",
     "text": "Hier steht der Wunsch nach Erfolg, Anerkennung und sichtbarer Leistung im Vordergrund. Der Typ 7 ergänzt den Ehrgeiz durch Innovationskraft und die Fähigkeit, neue Möglichkeiten zu erkennen. Der Typ 8 sorgt für Durchsetzungsvermögen und Entschlossenheit.\n\nDiese Variante ist stark auf Ergebnisse ausgerichtet. Sie möchte erfolgreich sein, Chancen nutzen und dabei möglichst unabhängig und handlungsfähig bleiben. Sie kann andere mit ihrer Zielstrebigkeit und ihrem Optimismus mitreißen.",
     "strengths": "Ehrgeiz, Charisma, Unternehmergeist, strategisches Denken und Umsetzungsstärke.",
-    "nuance": "",
+    "nuance": "Ein ehrgeiziger, charismatischer und unternehmerischer Mensch, der Chancen erkennt, sichtbare Erfolge erzielen will und andere mit Zielstrebigkeit und Optimismus mitreißt.",
     "shadow": "Erfolg und Produktivität können einen übermäßigen Stellenwert bekommen. Ungeduld, Konkurrenzdenken und die Tendenz, Schwäche nicht zeigen zu wollen, können Beziehungen belasten."
    },
    "387": {
@@ -108,7 +108,7 @@
     "summary": "Erfolg durch Kontrolle und Entschlossenheit.",
     "text": "Auch hier dominiert der Erfolgswille. Allerdings wird dieser stärker durch Durchsetzungskraft und Kontrolle geprägt. Der Typ 8 sorgt dafür, dass Ziele entschlossen verfolgt und Hindernisse direkt angegangen werden. Der Typ 7 bringt Flexibilität, Ideenreichtum und die Suche nach neuen Wegen ein.\n\nDiese Variante möchte nicht nur erfolgreich sein, sondern auch die Kontrolle über den eigenen Weg behalten. Sie kann sehr zielstrebig, selbstbewusst und entscheidungsfreudig auftreten.",
     "strengths": "Führungsfähigkeit, Entschlossenheit, strategische Klarheit, Eigenständigkeit und Leistungsorientierung.",
-    "nuance": "",
+    "nuance": "Ein zielstrebiger, selbstbewusster und entscheidungsfreudiger Mensch, der erfolgreich sein und die Kontrolle über seinen Weg behalten will.",
     "shadow": "Der Wunsch nach Kontrolle kann zu Dominanz führen. Andere werden möglicherweise zu wenig einbezogen, während spontane Ideen oder neue Projekte von der eigentlichen Zielsetzung ablenken können."
    },
    "738": {
@@ -121,7 +121,7 @@
     "summary": "Innovation durch Leistung und Durchsetzung.",
     "text": "Hier steht die Suche nach Möglichkeiten und neuen Perspektiven an erster Stelle. Der Typ 7 möchte gestalten, entdecken und sich nicht durch Begrenzungen aufhalten lassen. Der Typ 3 gibt dieser Energie eine klare Erfolgsrichtung, während der Typ 8 für Mut und Durchsetzungskraft sorgt.\n\nDiese Variante ist häufig dynamisch, unternehmerisch und zukunftsorientiert. Sie erkennt Chancen schnell und möchte sie möglichst unmittelbar in die Tat umsetzen.",
     "strengths": "Innovationskraft, Begeisterungsfähigkeit, Risikobereitschaft, Kreativität und Tatendrang.",
-    "nuance": "",
+    "nuance": "Ein dynamischer, zukunftsorientierter und unternehmerischer Mensch, der Chancen schnell erkennt und sie unmittelbar in die Tat umsetzen will.",
     "shadow": "Die Begeisterung für neue Möglichkeiten kann zu Überforderung und mangelnder Ausdauer führen. Die eigene Energie wird möglicherweise auf zu viele Projekte verteilt, während Kritik oder Widerstände als unnötige Einschränkung empfunden werden."
    },
    "783": {
@@ -134,7 +134,7 @@
     "summary": "Innovation durch Unabhängigkeit und Kontrolle.",
     "text": "Die Offenheit für Möglichkeiten wird hier unmittelbar mit Durchsetzungskraft verbunden. Der Typ 8 sorgt dafür, dass Ideen nicht nur entwickelt, sondern entschlossen verfolgt werden. Der Typ 3 ergänzt diese Kombination durch den Wunsch nach Erfolg, Anerkennung und sichtbaren Ergebnissen.\n\nDiese Variante möchte unabhängig handeln, eigene Wege gehen und sich nicht von anderen ausbremsen lassen. Sie besitzt häufig eine starke persönliche Präsenz und kann andere für ambitionierte Vorhaben gewinnen.",
     "strengths": "Mut, Eigenständigkeit, Initiative, Führungsstärke und die Fähigkeit, neue Wege konsequent zu verfolgen.",
-    "nuance": "",
+    "nuance": "Ein mutiger, eigenständiger und präsenter Mensch, der unabhängig handeln will, eigene Wege geht und andere für ehrgeizige Vorhaben gewinnt.",
     "shadow": "Der Drang nach Freiheit und Selbstbestimmung kann dazu führen, dass langfristige Verpflichtungen oder notwendige Routinen als Einschränkung empfunden werden. Der Wunsch, sich durchzusetzen, kann außerdem den Blick auf die Bedürfnisse anderer verengen."
    },
    "837": {
@@ -147,7 +147,7 @@
     "summary": "Einfluss durch Leistung und Strategie.",
     "text": "Hier steht der Wille zur Selbstbestimmung und Einflussnahme im Vordergrund. Der Typ 3 ergänzt die Durchsetzungskraft durch Leistungsorientierung und strategisches Denken. Der Typ 7 bringt Flexibilität, Optimismus und die Bereitschaft ein, neue Möglichkeiten zu erschließen.\n\nDiese Variante möchte die Dinge selbst in die Hand nehmen, Verantwortung übernehmen und sichtbare Ergebnisse erzielen. Sie kann eine natürliche Führungsrolle einnehmen und besitzt häufig einen ausgeprägten Wettbewerbsgeist.",
     "strengths": "Entschlossenheit, Führungsstärke, Leistungsbereitschaft, strategisches Handeln und Belastbarkeit.",
-    "nuance": "",
+    "nuance": "Ein entschlossener, belastbarer und führungsstarker Mensch, der Verantwortung übernimmt, Dinge selbst in die Hand nimmt und sichtbare Ergebnisse erzielen will.",
     "shadow": "Die Verbindung von Macht- und Erfolgsstreben kann zu übermäßigem Konkurrenzdenken führen. Eigene Vorstellungen werden möglicherweise zu kompromisslos verfolgt, während die spielerische und kreative Seite zu kurz kommt."
    },
    "873": {
@@ -160,7 +160,7 @@
     "summary": "Einfluss durch Innovation und Freiheit.",
     "text": "Die Durchsetzungskraft des Typs 8 wird hier besonders durch die Innovationsfreude und den Freiheitsdrang des Typs 7 geprägt. Der Typ 3 ergänzt diese Kombination durch Zielorientierung und den Wunsch nach persönlicher Bedeutung.\n\nDiese Variante möchte unabhängig bleiben, Chancen ergreifen und Veränderungen aktiv vorantreiben. Sie ist häufig direkt, energiegeladen und bereit, Risiken einzugehen. Sie bevorzugt Handlungsspielraum und möchte selbst bestimmen, wohin die Entwicklung führt.",
     "strengths": "Mut, Innovationskraft, Unabhängigkeit, Unternehmungsgeist und die Fähigkeit, Veränderungen anzustoßen.",
-    "nuance": "",
+    "nuance": "Ein direkter, energiegeladener und risikobereiter Mensch, der unabhängig bleiben, Chancen ergreifen und Veränderungen aktiv vorantreiben will.",
     "shadow": "Impulsivität und Ungeduld können dazu führen, dass Entscheidungen zu schnell getroffen werden. Langfristige Konsequenzen werden möglicherweise unterschätzt, während der Wunsch nach Freiheit und Einfluss zu Konflikten führen kann."
    }
   }
@@ -173,7 +173,7 @@
   "directions": "Die erste Zahl zeigt innerhalb dieses Arbeitsmodells, welche Grundausrichtung den stärksten Einfluss auf die Persönlichkeit hat.\n\n3 zuerst – 379 und 397: Der erfolgsorientierte Botschafter\nDer Wunsch nach Erfolg, Anerkennung und persönlicher Bedeutung steht im Vordergrund. Begeisterung und Harmonie werden eingesetzt, um Ziele zu erreichen und Menschen für sich zu gewinnen.\n• 379: Erfolg durch Begeisterung und positive Ausstrahlung.\n• 397: Erfolg durch Harmonie und soziale Vermittlung.\n\n7 zuerst – 739 und 793: Der begeisternde Botschafter\nDie Suche nach Möglichkeiten, Erfahrungen und positiven Perspektiven steht im Vordergrund. Erfolg und Harmonie unterstützen die eigene Offenheit und den Wunsch, Menschen mitzunehmen.\n• 739: Begeisterung mit Zielorientierung.\n• 793: Begeisterung mit sozialer Verbundenheit.\n\n9 zuerst – 937 und 973: Der verbindende Botschafter\nHarmonie, Zugehörigkeit und ein friedliches Miteinander stehen im Vordergrund. Erfolg und Optimismus ergänzen diese Grundausrichtung.\n• 937: Harmonie mit Erfolgsorientierung.\n• 973: Harmonie mit Optimismus und Lebensfreude.\n\nDie zweite Zahl beschreibt in diesem Arbeitsmodell, wodurch die dominante Ausrichtung besonders geprägt wird:\n• 3 – Erfolg und Anerkennung: zielorientiert, leistungsbewusst, wirkungsorientiert.\n• 7 – Begeisterung und Möglichkeiten: optimistisch, offen, ideenreich.\n• 9 – Harmonie und Verbindung: diplomatisch, ausgleichend, gemeinschaftsorientiert.\n\nDie Kombinationen unterscheiden sich dadurch, ob die jeweilige Hauptausrichtung eher leistungsorientiert, begeisterungsorientiert oder harmonisierend zum Ausdruck kommt.",
   "distinction": "Die sechs Varianten teilen den Wunsch nach einer positiven, erfolgreichen und möglichst konfliktarmen Lebensgestaltung. Der Unterschied liegt darin, was dabei zuerst kommt:\n• 379: Ich möchte erfolgreich sein, Menschen begeistern und dabei Harmonie bewahren.\n• 397: Ich möchte erfolgreich sein, Menschen verbinden und neue Möglichkeiten eröffnen.\n• 739: Ich möchte Möglichkeiten entdecken, etwas erreichen und andere mitnehmen.\n• 793: Ich möchte Freude und Verbundenheit erleben und dabei Anerkennung finden.\n• 937: Ich möchte Harmonie schaffen, erfolgreich sein und positive Erfahrungen ermöglichen.\n• 973: Ich möchte in Frieden leben, offen für das Leben bleiben und dabei etwas aus mir machen.\n\nDie drei Leitsätze:\n• 3 zuerst: „Ich möchte etwas erreichen, Menschen begeistern und dabei positiv wahrgenommen werden.“\n• 7 zuerst: „Ich möchte Möglichkeiten entdecken, Freude vermitteln und gemeinsam etwas bewegen.“\n• 9 zuerst: „Ich möchte Menschen verbinden, Harmonie bewahren und ein angenehmes Miteinander schaffen.“",
   "closing": "Die Ambassador-Tritype® verbindet Ehrgeiz, Optimismus und Harmoniebedürfnis. Sie besitzt häufig eine freundliche, offene und diplomatische Ausstrahlung und kann Menschen für Ideen, Projekte und gemeinsame Ziele gewinnen.\n\nIhr besonderes Talent liegt darin, Erfolg nicht ausschließlich als individuelle Leistung zu verstehen, sondern ihn mit sozialer Verbindung, positiver Atmosphäre und gemeinschaftlichem Erleben zu verknüpfen.\n\nDie zentrale Entwicklungsaufgabe besteht darin, auch dann authentisch und klar zu bleiben, wenn die eigene Meinung zu Spannungen führen könnte. Denn wirkliche Verbindung entsteht nicht nur durch Freundlichkeit und Zustimmung, sondern auch durch Ehrlichkeit, Abgrenzung und die Bereitschaft, schwierige Themen anzusprechen.\n\nDer Ambassador möchte erfolgreich sein, Menschen begeistern und eine Welt schaffen, in der sich möglichst viele willkommen und verbunden fühlen.",
-  "orders_note": "Die erste Zahl zeigt innerhalb dieses Arbeitsmodells die Grundausrichtung, die zweite, wodurch sie besonders geprägt wird, die dritte ergänzt sie. Das ist ein Arbeitsmodell, keine offizielle Typenlehre.",
+  "orders_note": "Die erste Zahl zeigt innerhalb dieses Arbeitsmodells die Grundausrichtung, die zweite, wodurch sie besonders geprägt wird, die dritte ergänzt sie. Das ist ein Arbeitsmodell, keine offizielle Typenlehre. Die Nuancierungen („Ein … Mensch, der …“) hat Claude aus den vorhandenen Texten abgeleitet und ergänzt; sie stammen nicht aus Marcs Vorlage und sind zu prüfen.",
   "orders": {
    "379": {
     "name": "Erfolgsorientierter Diplomat",
@@ -185,7 +185,7 @@
     "summary": "Erfolg durch Begeisterung und Harmonie.",
     "text": "Hier steht der Wunsch nach Erfolg und Anerkennung im Vordergrund. Die Offenheit und Begeisterungsfähigkeit des Typs 7 helfen dabei, Chancen zu erkennen und andere für eigene Vorhaben zu gewinnen. Der Typ 9 sorgt für eine diplomatische, freundliche und ausgleichende Wirkung.\n\nDiese Variante möchte etwas erreichen, dabei sympathisch und zugänglich bleiben und möglichst viele Menschen mitnehmen.",
     "strengths": "Charisma, Kontaktfähigkeit, Optimismus, Zielorientierung und diplomatisches Geschick.",
-    "nuance": "",
+    "nuance": "Ein charismatischer, optimistischer und zielstrebiger Mensch, der Anerkennung und Erfolg anstrebt und dabei freundlich, zugänglich und ausgleichend bleibt.",
     "shadow": "Die eigene Wirkung kann wichtiger werden als die eigene innere Wahrheit. Konflikte werden möglicherweise vermieden, um das positive Bild und die Harmonie nicht zu gefährden."
    },
    "397": {
@@ -198,7 +198,7 @@
     "summary": "Erfolg durch soziale Verbundenheit.",
     "text": "Auch hier dominiert der Erfolgsantrieb. Allerdings wird dieser stärker durch Harmonie und soziale Verträglichkeit geprägt. Der Typ 9 vermittelt zunächst Ruhe und Zugewandtheit, während der Typ 7 für Ideen, Lebendigkeit und neue Perspektiven sorgt.\n\nDiese Variante möchte erfolgreich sein, ohne andere zu übergehen. Sie kann Menschen zusammenführen und ihnen das Gefühl geben, Teil eines gemeinsamen Vorhabens zu sein.",
     "strengths": "Soziale Intelligenz, Vermittlungsfähigkeit, Anpassungsvermögen und positive Ausstrahlung.",
-    "nuance": "",
+    "nuance": "Ein sozial kluger, anpassungsfähiger und zugewandter Mensch, der Erfolg anstrebt, ohne andere zu übergehen, und Menschen für ein gemeinsames Vorhaben zusammenführt.",
     "shadow": "Eigene Bedürfnisse und Meinungen können zugunsten der Akzeptanz zurückgestellt werden. Manchmal wird zu lange versucht, es allen recht zu machen."
    },
    "739": {
@@ -211,7 +211,7 @@
     "summary": "Begeisterung durch Leistung und Zielorientierung.",
     "text": "Hier steht die Begeisterung für Möglichkeiten an erster Stelle. Der Typ 7 sucht neue Erfahrungen, Ideen und Perspektiven. Der Typ 3 unterstützt diese Offenheit durch Zielorientierung und den Wunsch, etwas Sichtbares zu erreichen. Der Typ 9 sorgt für eine freundliche und verbindende Ausstrahlung.\n\nDiese Variante wirkt häufig dynamisch, aufgeschlossen und mitreißend. Sie möchte Menschen inspirieren und gemeinsam etwas Positives verwirklichen.",
     "strengths": "Begeisterungsfähigkeit, Unternehmungslust, Charisma, Kreativität und soziale Offenheit.",
-    "nuance": "",
+    "nuance": "Ein dynamischer, aufgeschlossener und mitreißender Mensch, der Möglichkeiten entdeckt, sichtbare Ergebnisse erreichen will und andere für Positives begeistert.",
     "shadow": "Die Vielzahl an Möglichkeiten kann zu Unbeständigkeit führen. Unangenehme Aufgaben oder Konflikte werden möglicherweise durch neue Ideen und Aktivitäten verdrängt."
    },
    "793": {
@@ -224,7 +224,7 @@
     "summary": "Begeisterung durch Harmonie und Kontakte.",
     "text": "Die Begeisterung des Typs 7 wird hier stärker durch Harmonie und soziale Verbundenheit geprägt. Der Typ 9 sorgt für eine entspannte, zugängliche Wirkung, während der Typ 3 das Bedürfnis nach Anerkennung und Erfolg ergänzt.\n\nDiese Variante versteht es häufig, Menschen miteinander bekannt zu machen, Kontakte zu pflegen und eine angenehme Atmosphäre zu schaffen. Sie möchte dazugehören, andere einbeziehen und dabei positive Resonanz erfahren.",
     "strengths": "Kontaktfreude, Charme, Offenheit, Diplomatie und die Fähigkeit, Netzwerke aufzubauen.",
-    "nuance": "",
+    "nuance": "Ein charmanter, offener und kontaktfreudiger Mensch, der Menschen miteinander verbindet, dazugehören möchte und dabei positive Resonanz sucht.",
     "shadow": "Die Suche nach angenehmen Begegnungen kann dazu führen, dass schwierige Themen ausgeklammert werden. Die eigene Zielsetzung kann dabei in den Hintergrund geraten oder sich zu stark nach der sozialen Umgebung richten."
    },
    "937": {
@@ -237,7 +237,7 @@
     "summary": "Harmonie durch Anerkennung und Erfolg.",
     "text": "Hier steht das Bedürfnis nach Harmonie und Zugehörigkeit an erster Stelle. Der Typ 3 ergänzt dieses Bedürfnis durch Leistungsbereitschaft und den Wunsch nach Anerkennung. Der Typ 7 bringt Optimismus, Offenheit und Lebensfreude ein.\n\nDiese Variante möchte eine positive Verbindung zu anderen herstellen und gleichzeitig als kompetent, erfolgreich und wertvoll wahrgenommen werden. Sie kann sehr zugänglich wirken und besitzt häufig ein gutes Gespür für soziale Erwartungen.",
     "strengths": "Freundlichkeit, diplomatisches Geschick, Verlässlichkeit, soziale Anpassungsfähigkeit und positive Ausstrahlung.",
-    "nuance": "",
+    "nuance": "Ein freundlicher, verlässlicher und diplomatischer Mensch, der Harmonie und Zugehörigkeit sucht und zugleich als kompetent und erfolgreich wahrgenommen werden möchte.",
     "shadow": "Die eigene Identität kann hinter den Erwartungen anderer verschwinden. Konflikte und unangenehme Entscheidungen werden möglicherweise hinausgeschoben, um die Harmonie zu erhalten."
    },
    "973": {
@@ -250,7 +250,7 @@
     "summary": "Harmonie durch Offenheit und Lebensfreude.",
     "text": "Das Harmoniebedürfnis des Typs 9 steht im Vordergrund. Der Typ 7 ergänzt es durch Optimismus, Neugier und die Suche nach angenehmen Möglichkeiten. Der Typ 3 sorgt für Zielorientierung und das Bedürfnis nach persönlicher Bedeutung.\n\nDiese Variante möchte ein friedliches und zugleich lebendiges Leben führen. Sie ist häufig freundlich, unkompliziert und aufgeschlossen. Sie kann andere mit ihrer gelassenen und positiven Art für sich gewinnen.",
     "strengths": "Gelassenheit, Optimismus, Offenheit, Freundlichkeit und eine angenehme soziale Präsenz.",
-    "nuance": "",
+    "nuance": "Ein gelassener, freundlicher und aufgeschlossener Mensch, der ein friedliches und zugleich lebendiges Leben führen möchte und andere mit seiner positiven Art gewinnt.",
     "shadow": "Die Kombination aus Harmoniebedürfnis und Vermeidung unangenehmer Erfahrungen kann dazu führen, dass wichtige Entscheidungen vertagt werden. Der eigene Ehrgeiz wird möglicherweise nicht konsequent verfolgt."
    }
   }
