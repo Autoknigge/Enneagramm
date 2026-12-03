@@ -101,7 +101,85 @@
  },
  "478": {
   "name": "Messenger",
-  "text": "Du bist intuitiv, einfallsreich und beschützend. Du willst originell, kreativ und direkt sein. Als aufmerksamer Beobachter deiner inneren und äußeren Welt bist du ein unkonventioneller, leidenschaftlicher und selbstsicherer Lösungsfinder. Du suchst nach Neuem und Innovativem und teilst dein Wissen gern mit anderen. Nach außen wirkst du selbstbewusst und elegant, innerlich bist du jedoch seelisch empfindsam und schüchtern."
+  "text": "Du bist intuitiv, einfallsreich und beschützend. Du willst originell, kreativ und direkt sein. Als aufmerksamer Beobachter deiner inneren und äußeren Welt bist du ein unkonventioneller, leidenschaftlicher und selbstsicherer Lösungsfinder. Du suchst nach Neuem und Innovativem und teilst dein Wissen gern mit anderen. Nach außen wirkst du selbstbewusst und elegant, innerlich bist du jedoch seelisch empfindsam und schüchtern.",
+  "compare": "Die Messenger-Gruppe 478 verbindet emotionale Tiefe (4), geistige Beweglichkeit (7) und Durchsetzungskraft (8). Im Unterschied zum Gentle Spirit 479 tritt hier an die Stelle der friedenssuchenden 9 die kraftvolle, beschützende und konfrontationsbereite 8.\n\nDie Reihenfolge entscheidet darüber, ob die Persönlichkeit eher emotional-authentisch, visionär oder machtvoll-direkt wirkt.",
+  "basis": "Der Messenger verbindet die emotionale Sensibilität und Individualität der 4 mit der Innovationskraft und Zukunftsorientierung der 7 sowie der Durchsetzungsfähigkeit und Schutzbereitschaft der 8.\n\nEr ist intuitiv, unkonventionell, leidenschaftlich und aufmerksam. Er möchte eigene Ideen verwirklichen, neue Wege entdecken und seine Erkenntnisse mit anderen teilen. Dabei besitzt er häufig ein ausgeprägtes Gespür für das Besondere, das Ungewöhnliche und das Veränderungspotenzial einer Situation.\n\nNach außen kann der Messenger selbstbewusst, direkt und unabhängig erscheinen. Innerlich ist er jedoch oft empfindsamer, als andere vermuten. Er möchte sich authentisch ausdrücken, seine Freiheit bewahren und zugleich verhindern, dass andere ihn kontrollieren, verletzen oder in seiner Entwicklung einschränken.\n\nDie drei Typen erfüllen unterschiedliche Funktionen:\n• Die 4 verleiht Individualität, emotionale Tiefe und den Wunsch nach authentischem Selbstausdruck.\n• Die 7 bringt Ideenreichtum, Innovation, Begeisterung und die Suche nach neuen Möglichkeiten.\n• Die 8 sorgt für Stärke, Entschlossenheit, Schutz und die Fähigkeit, sich durchzusetzen.\n\nDie Reihenfolge bestimmt, welche dieser Qualitäten die Persönlichkeit am stärksten prägt und wie die beiden anderen Typen eingesetzt werden.",
+  "distinction": "Die Messenger-Gruppe unterscheidet sich von der Gentle-Spirit-Gruppe durch die Art, wie sie mit Widerständen umgeht.\n\nDer Gentle Spirit sucht eher nach innerem Frieden, Akzeptanz und einer harmonischen Lösung. Der Messenger ist stärker bereit, sich zu behaupten, Grenzen zu setzen und aktiv Einfluss zu nehmen.\n\nDie 4 möchte authentisch sein. Die 7 möchte Möglichkeiten entdecken. Die 8 möchte selbstbestimmt handeln.\n\nJe nach Reihenfolge entsteht daraus eine andere Persönlichkeit:\n• 4 zuerst: „Ich möchte meine eigene Wahrheit ausdrücken und verteidigen.“\n• 7 zuerst: „Ich möchte neue Möglichkeiten entdecken und frei verwirklichen.“\n• 8 zuerst: „Ich möchte selbst bestimmen, schützen und wirksam handeln.“\n\nDer Messenger ist in seiner Grundstruktur ein intuitiver, innovativer und beschützender Persönlichkeitstyp, dessen Individualität, Ideenreichtum und Durchsetzungskraft je nach Reihenfolge unterschiedlich miteinander verbunden werden.",
+  "orders_note": "Die Reihenfolge verändert nicht die drei vorhandenen Qualitäten, sondern ihre Hierarchie, Funktion und Ausdrucksform. Die zweite Zahl ist besonders wichtig, weil sie zeigt, welche Strategie der dominante Typ bevorzugt einsetzt. Die dritte Zahl wirkt als zusätzliche Färbung und beeinflusst, wie die beiden führenden Qualitäten nach außen ergänzt werden.",
+  "orders": {
+   "478": {
+    "name": "Leidenschaftlicher Visionär",
+    "tag": "individuell, kreativ, innovativ und entschlossen",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem authentisch sein und ihre persönliche Wahrheit bewahren. Die 8 schützt die eigene Identität, während die 7 neue Ausdrucksmöglichkeiten eröffnet.",
+    "motto": "4 zuerst: „Ich möchte meine eigene Wahrheit ausdrücken und verteidigen.“",
+    "second": "Individualität wird durch Ideen und Möglichkeiten erweitert",
+    "summary": "Individualität wird durch Innovation belebt und durch Stärke verwirklicht.",
+    "text": "Die 4 steht im Vordergrund. Der Mensch möchte sich als eigenständige, unverwechselbare Persönlichkeit erleben und seine innere Wahrheit zum Ausdruck bringen.\n\nDie 7 eröffnet neue Möglichkeiten und verleiht der emotionalen Tiefe einen kreativen, innovativen und zukunftsorientierten Ausdruck. Die 8 gibt ihm schließlich den Mut, seine Ideen zu vertreten und sich gegen Widerstände durchzusetzen.\n\nDer 478 verbindet Individualität mit Begeisterung und Entschlossenheit. Er möchte nicht nur anders denken, sondern auch etwas Eigenständiges erschaffen und sichtbar machen.",
+    "nuance": "Ein kreativer, leidenschaftlicher und intuitiver Mensch, der seine persönliche Vision verwirklichen und andere durch seine Originalität inspirieren möchte.",
+    "shadow": "Empfindlichkeit gegenüber Zurückweisung, dramatische Selbstbehauptung und die Tendenz, emotionale Verletzungen durch Stärke oder Unabhängigkeit zu überspielen."
+   },
+   "487": {
+    "name": "Empfindsamer Kämpfer",
+    "tag": "authentisch, selbstbehauptend, unabhängig und leidenschaftlich",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem authentisch sein und ihre persönliche Wahrheit bewahren. Die 8 schützt die eigene Identität, während die 7 neue Ausdrucksmöglichkeiten eröffnet.",
+    "motto": "4 zuerst: „Ich möchte meine eigene Wahrheit ausdrücken und verteidigen.“",
+    "second": "Individualität wird durch Stärke und Selbstbehauptung geschützt",
+    "summary": "Individualität wird zuerst verteidigt und anschließend durch neue Möglichkeiten erweitert.",
+    "text": "Auch hier steht die 4 an erster Stelle. Die Individualität und emotionale Authentizität bilden den Ausgangspunkt.\n\nIm Unterschied zum 478 folgt jedoch die 8 vor der 7. Dadurch wird die Selbstbehauptung stärker betont. Der Mensch möchte seine persönliche Wahrheit nicht nur ausdrücken, sondern sie verteidigen und gegen Einschränkungen schützen.\n\nDie 7 dient anschließend dazu, neue Wege zu finden, Lösungen zu entwickeln und sich aus festgefahrenen Situationen zu befreien.",
+    "nuance": "Ein emotional tiefgründiger, unabhängiger und kämpferischer Mensch, der seine Überzeugungen verteidigt und sich nicht gerne in seiner Persönlichkeit oder Freiheit einschränken lässt.",
+    "shadow": "Verletzlichkeit kann sich in Trotz, Härte oder Konfrontation verwandeln. Die Person könnte schneller kämpfen, als sie ihre Gefühle offenlegt."
+   },
+   "748": {
+    "name": "Visionärer Impulsgeber",
+    "tag": "begeistert, kreativ, inspirierend und durchsetzungsfähig",
+    "lead": "Kopfführend (7 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem Möglichkeiten entdecken und Freiheit gewinnen. Die 8 ermöglicht die Umsetzung, während die 4 den Ideen eine persönliche Bedeutung verleiht.",
+    "motto": "7 zuerst: „Ich möchte neue Möglichkeiten entdecken und frei verwirklichen.“",
+    "second": "Begeisterung erhält emotionale Tiefe und Originalität",
+    "summary": "Neue Möglichkeiten erhalten emotionale Tiefe und werden entschlossen umgesetzt.",
+    "text": "Die 7 steht an erster Stelle. Der Mensch wird zunächst durch Möglichkeiten, Ideen, Begeisterung und den Wunsch nach Veränderung motiviert.\n\nDie 4 verleiht diesen Ideen eine persönliche und emotionale Tiefe. Es geht nicht nur darum, etwas Neues zu erleben, sondern etwas Eigenständiges und Bedeutungsvolles zu schaffen.\n\nDie 8 sorgt dafür, dass aus der Vision eine konkrete Handlung werden kann. Sie verleiht Mut, Durchsetzungskraft und die Bereitschaft, Verantwortung zu übernehmen.",
+    "nuance": "Ein inspirierender, kreativer und entschlossener Mensch, der neue Möglichkeiten erkennt und andere dazu bewegen kann, ungewöhnliche Wege zu gehen.",
+    "shadow": "Ungeduld, Überforderung durch zu viele Ideen und die Tendenz, Widerstände mit übermäßiger Energie oder Druck zu überwinden."
+   },
+   "784": {
+    "name": "Freiheitsliebender Reformer",
+    "tag": "dynamisch, unabhängig, direkt und veränderungsorientiert",
+    "lead": "Kopfführend (7 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem Möglichkeiten entdecken und Freiheit gewinnen. Die 8 ermöglicht die Umsetzung, während die 4 den Ideen eine persönliche Bedeutung verleiht.",
+    "motto": "7 zuerst: „Ich möchte neue Möglichkeiten entdecken und frei verwirklichen.“",
+    "second": "Begeisterung wird durch Macht und Unabhängigkeit verwirklicht",
+    "summary": "Neue Möglichkeiten werden durch Selbstbehauptung und Unabhängigkeit verwirklicht.",
+    "text": "Die 7 führt und sucht nach Freiheit, Möglichkeiten und neuen Erfahrungen.\n\nDie 8 steht an zweiter Stelle und verleiht der Persönlichkeit eine besonders direkte, selbstbestimmte und durchsetzungsfähige Ausrichtung. Der Mensch möchte nicht nur neue Wege entdecken, sondern auch die Freiheit besitzen, sie ohne fremde Kontrolle zu beschreiten.\n\nDie 4 an dritter Stelle bringt eine persönliche, emotionale und kreative Note ein. Sie sorgt dafür, dass hinter der Tatkraft eine individuelle Vorstellung davon steht, was authentisch und bedeutsam ist.",
+    "nuance": "Ein dynamischer, unabhängiger und entschlossener Mensch, der Veränderungen aktiv herbeiführt und sich gegen Einschränkungen seiner Freiheit wehrt.",
+    "shadow": "Dominanz, impulsive Entscheidungen und die Neigung, persönliche Verletzlichkeit hinter Aktivität, Stärke oder Rebellion zu verbergen."
+   },
+   "847": {
+    "name": "Beschützender Idealist",
+    "tag": "kraftvoll, werteorientiert, leidenschaftlich und lösungsorientiert",
+    "lead": "Bauchführend (8 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem selbstbestimmt handeln und Einfluss nehmen. Die 7 erweitert ihre Handlungsmöglichkeiten, während die 4 dem Handeln eine persönliche und emotionale Dimension gibt.",
+    "motto": "8 zuerst: „Ich möchte selbst bestimmen, schützen und wirksam handeln.“",
+    "second": "Stärke wird durch persönliche Werte und emotionale Bedeutung geprägt",
+    "summary": "Stärke dient der Verteidigung persönlicher Werte und wird durch innovative Lösungen ergänzt.",
+    "text": "Die 8 steht an erster Stelle. Der Mensch möchte selbstbestimmt handeln, Einfluss nehmen und sich sowie andere vor Bedrohungen schützen.\n\nDie 4 an zweiter Stelle verleiht dieser Stärke eine persönliche und emotionale Grundlage. Die Person kämpft häufig nicht nur um Macht oder Freiheit, sondern für etwas, das ihr innerlich besonders wichtig ist.\n\nDie 7 bringt anschließend Ideenreichtum, strategische Beweglichkeit und die Suche nach innovativen Lösungen ein.",
+    "nuance": "Ein kraftvoller, leidenschaftlicher und beschützender Mensch, der seine Überzeugungen mit Nachdruck vertritt und kreative Wege findet, seine Ziele zu erreichen.",
+    "shadow": "Übermäßiger Beschützerinstinkt, emotionale Überreaktionen und die Tendenz, andere zu kontrollieren, wenn die eigene Sicherheit oder persönliche Werte bedroht erscheinen."
+   },
+   "874": {
+    "name": "Strategischer Macher",
+    "tag": "selbstbewusst, innovativ, zielorientiert und handlungsstark",
+    "lead": "Bauchführend (8 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem selbstbestimmt handeln und Einfluss nehmen. Die 7 erweitert ihre Handlungsmöglichkeiten, während die 4 dem Handeln eine persönliche und emotionale Dimension gibt.",
+    "motto": "8 zuerst: „Ich möchte selbst bestimmen, schützen und wirksam handeln.“",
+    "second": "Stärke wird durch Ideenreichtum und strategische Beweglichkeit ergänzt",
+    "summary": "Stärke dient der Umsetzung von Möglichkeiten und erhält durch die 4 eine individuelle Färbung.",
+    "text": "Die 8 bildet das Zentrum. Der Mensch möchte unabhängig sein, Einfluss nehmen und seine Vorstellungen in der Realität umsetzen.\n\nDie 7 steht an zweiter Stelle und unterstützt die 8 durch Ideenreichtum, strategisches Denken und die Fähigkeit, Chancen zu erkennen. Die 4 an dritter Stelle verleiht dem Handeln eine individuelle und emotionale Färbung.\n\nIm Unterschied zum 847 steht hier weniger die persönliche Bedeutung eines Anliegens im Vordergrund als die Möglichkeit, es wirkungsvoll und erfolgreich umzusetzen.",
+    "nuance": "Ein selbstbewusster, innovativer und zielorientierter Mensch, der schnell Lösungen findet, Verantwortung übernimmt und andere durch seine Entschlossenheit mitreißen kann.",
+    "shadow": "Ungeduld, übermäßige Kontrolle und die Tendenz, Gefühle zugunsten von Effizienz, Erfolg oder Handlungsfähigkeit zurückzustellen."
+   }
+  }
  },
  "479": {
   "name": "Gentle Spirit",
@@ -115,7 +193,8 @@
     "summary": "Identität und Sehnsucht stehen im Vordergrund; die 7 eröffnet Möglichkeiten, die 9 bewahrt den inneren Frieden.",
     "text": "Die 4 möchte sich als eigenständige, authentische Persönlichkeit erleben. Die 7 öffnet den Blick für neue Möglichkeiten und verhindert, dass die emotionale Tiefe ausschließlich in Melancholie mündet. Die 9 sorgt dafür, dass die eigene Andersartigkeit nicht zu stark in Konflikt mit der Umwelt gerät.",
     "nuance": "Ein Mensch, der seine Individualität und emotionale Wahrheit bewahren möchte, dabei aber stets nach einer positiven, friedlichen Perspektive sucht.",
-    "shadow": "Idealisierung, Sehnsucht nach einem anderen Leben und das Verbergen von Schmerz hinter Hoffnung."
+    "shadow": "Idealisierung, Sehnsucht nach einem anderen Leben und das Verbergen von Schmerz hinter Hoffnung.",
+    "motto": ""
    },
    "497": {
     "name": "Empfindsamer Idealist",

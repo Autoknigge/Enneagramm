@@ -128,24 +128,27 @@ object Tritype {
     }
 
     class Variant(
-        val name: String, val tag: String, val lead: String, val second: String,
+        val name: String, val tag: String, val lead: String, val leadText: String, val motto: String, val second: String,
         val summary: String, val text: String, val nuance: String, val shadow: String
     )
 
-    /** Ausformulierte Variante einer Reihenfolge, falls für die Gruppe vorhanden (zurzeit nur 479). */
+    /** Ausformulierte Variante einer Reihenfolge, falls für die Gruppe vorhanden (zurzeit 479 und 478). */
     fun variant(ctx: Context, d: List<Int>): Variant? {
         val all: JSONObject = cache ?: loadAll(ctx).also { cache = it }
         val v = all.optJSONObject(key(d))?.optJSONObject("orders")?.optJSONObject(d.joinToString("")) ?: return null
         return Variant(
-            v.optString("name"), v.optString("tag"), v.optString("lead"), v.optString("second"),
+            v.optString("name"), v.optString("tag"), v.optString("lead"), v.optString("lead_text"), v.optString("motto"), v.optString("second"),
             v.optString("summary"), v.optString("text"), v.optString("nuance"), v.optString("shadow")
         )
     }
 
-    fun ordersNote(ctx: Context, d: List<Int>): String {
+    /** Zusatztexte zur Gruppe: "compare", "basis", "distinction", "orders_note". */
+    fun field(ctx: Context, d: List<Int>, name: String): String {
         val all: JSONObject = cache ?: loadAll(ctx).also { cache = it }
-        return all.optJSONObject(key(d))?.optString("orders_note") ?: ""
+        return all.optJSONObject(key(d))?.optString(name) ?: ""
     }
+
+    fun ordersNote(ctx: Context, d: List<Int>): String = field(ctx, d, "orders_note")
 
     /** Alle sechs Reihenfolgen einer Gruppe, z. B. 468, 486, 648, 684, 846, 864. */
     fun orders(d: List<Int>): List<String> {

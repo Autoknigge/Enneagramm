@@ -404,6 +404,13 @@ class MainActivity : AppCompatActivity() {
             if (grp != null) {
                 c.addView(text("Die Gruppe", 13f, GOLD, true), lp(18))
                 c.addView(text(grp.text, 15f, INK), lp(4))
+                val cmp = Tritype.field(this, d, "compare")
+                if (cmp.isNotEmpty()) c.addView(text(cmp, 14f, DIM), lp(10))
+                val basis = Tritype.field(this, d, "basis")
+                if (basis.isNotEmpty()) {
+                    c.addView(text("Grundcharakter", 13f, GOLD, true), lp(18))
+                    c.addView(text(basis, 15f, INK), lp(4))
+                }
             } else {
                 c.addView(text("Zu dieser Gruppe (${Tritype.key(d)}) ist noch kein Text hinterlegt. Die drei Zahlen oben beschreiben ihre Bausteine.", 13f, DIM), lp(18))
             }
@@ -415,10 +422,16 @@ class MainActivity : AppCompatActivity() {
                 c.addView(text(variant.text, 15f, INK), lp(8))
                 if (variant.nuance.isNotEmpty()) c.addView(text("Nuance: ${variant.nuance}", 14f, INK), lp(8))
                 if (variant.shadow.isNotEmpty()) c.addView(text("Schattenseite: ${variant.shadow}", 14f, DIM), lp(8))
-                if (variant.lead.isNotEmpty()) c.addView(text("Grundausrichtung: ${variant.lead}", 13f, DIM), lp(10))
+                if (variant.motto.isNotEmpty()) c.addView(text(variant.motto, 14f, INK), lp(8))
+                if (variant.lead.isNotEmpty()) c.addView(text("Grundausrichtung: ${variant.lead}" + (if (variant.leadText.isNotEmpty()) ". ${variant.leadText}" else ""), 13f, DIM), lp(10))
                 if (variant.second.isNotEmpty()) c.addView(text("Zweite Zahl (${d[1]}): ${variant.second}", 13f, DIM), lp(4))
                 val on = Tritype.ordersNote(this, d)
                 if (on.isNotEmpty()) c.addView(text(on, 11f, DIM), lp(8))
+                val dist = Tritype.field(this, d, "distinction")
+                if (dist.isNotEmpty()) {
+                    c.addView(text("Die zentrale Unterscheidung", 13f, GOLD, true), lp(18))
+                    c.addView(text(dist, 14f, INK), lp(4))
+                }
             }
             val (flow, perPos) = Tritype.nuance(d)
             c.addView(text("Was deine Reihenfolge ändert", 13f, GOLD, true), lp(18))
