@@ -85,7 +85,85 @@
  },
  "458": {
   "name": "Gelehrter",
-  "text": "Du bist intuitiv, wissbegierig und beschützend. Du willst originell, weise und direkt sein. Du erforschst die menschliche Psyche, bildest dir schnell eine fundierte Meinung zu dem, was du lernst, und teilst sie auch gern mit anderen. Du bist eher introvertiert und giltst als intuitiver, strategischer Denker. Du blickst in die Vergangenheit und erkennst große Denker und Philosophen der Geschichte, denen du nacheifern möchtest. Du erkennst Zusammenhänge, die anderen oft entgehen, und konzentrierst dich darauf."
+  "text": "Du bist intuitiv, wissbegierig und beschützend. Du willst originell, weise und direkt sein. Du erforschst die menschliche Psyche, bildest dir schnell eine fundierte Meinung zu dem, was du lernst, und teilst sie auch gern mit anderen. Du bist eher introvertiert und giltst als intuitiver, strategischer Denker. Du blickst in die Vergangenheit und erkennst große Denker und Philosophen der Geschichte, denen du nacheifern möchtest. Du erkennst Zusammenhänge, die anderen oft entgehen, und konzentrierst dich darauf.",
+  "compare": "Im Unterschied zum Kontemplativen 459 tritt hier an die Stelle der friedenssuchenden 9 die kraftvolle 8. Dadurch wird aus dem zurückgezogenen Beobachter ein unabhängiger, strategischer und meinungsstarker Denker, der seine Erkenntnisse auch vertreten und durchsetzen möchte.\n\nDer zentrale Antrieb dieser Gruppe ist: die tieferen Zusammenhänge der Welt erkennen, eigenständige Erkenntnisse gewinnen und daraus eine fundierte, unabhängige Position entwickeln.\n\nDie Reihenfolge entscheidet, ob das Denken eher von Individualität, Wissensdurst oder strategischer Durchsetzungskraft geprägt wird.",
+  "basis": "Der Gelehrte verbindet die emotionale Sensibilität und Individualität der 4 mit der Wissensorientierung und geistigen Unabhängigkeit der 5 sowie der Durchsetzungsfähigkeit und Schutzbereitschaft der 8.\n\nEr ist intuitiv, wissbegierig, tiefgründig und strategisch denkend. Er möchte die Welt verstehen, verborgene Zusammenhänge erkennen und sich eine eigenständige Meinung bilden. Dabei interessiert er sich häufig für Psychologie, Philosophie, Geschichte, Wissenschaft und die grundlegenden Strukturen menschlichen Verhaltens.\n\nDer Gelehrte gibt sich selten mit oberflächlichen Erklärungen zufrieden. Er beobachtet, analysiert und entwickelt eigene Denkmodelle. Besonders interessant sind für ihn Zusammenhänge, die anderen möglicherweise entgehen.\n\nDie 4 verleiht ihm Individualität, emotionale Tiefe und den Wunsch nach eigenständigem Denken. Die 5 sorgt für Analysefähigkeit, Wissensdurst und geistige Unabhängigkeit. Die 8 bringt Entschlossenheit, strategisches Handeln und die Bereitschaft, die eigenen Erkenntnisse zu vertreten.\n\nNach außen wirkt der Gelehrte häufig ruhig, unabhängig und intellektuell. Er kann jedoch sehr bestimmt, direkt und kompromisslos auftreten, wenn seine Überzeugungen oder seine persönliche Freiheit infrage gestellt werden.\n\nDie drei Typen erfüllen unterschiedliche Funktionen:\n• Die 4 verleiht Individualität, emotionale Tiefe und den Wunsch nach einer eigenen geistigen Identität.\n• Die 5 bringt Wissensdurst, Analysefähigkeit, Beobachtung und geistige Unabhängigkeit.\n• Die 8 sorgt für Stärke, Entschlossenheit, strategische Umsetzung und die Fähigkeit, die eigene Position zu verteidigen.\n\nDie Reihenfolge bestimmt, welche dieser Qualitäten die Persönlichkeit am stärksten prägt und wie die beiden anderen Typen eingesetzt werden.",
+  "distinction": "Die Gelehrten-Gruppe unterscheidet sich vom Kontemplativen 459 durch die starke Durchsetzungs- und Schutzorientierung der 8.\n\nDer Kontemplative möchte vor allem verstehen, beobachten und seine geistige Unabhängigkeit bewahren. Er zieht sich eher zurück, um Gedanken und Erkenntnisse in Ruhe zu entwickeln.\n\nDer Gelehrte möchte darüber hinaus seine Erkenntnisse vertreten, eigene Denkmodelle entwickeln und mit ihnen Einfluss auf die Welt nehmen. Er ist stärker bereit, sich intellektuellen Auseinandersetzungen zu stellen und seine Position gegen Widerstände zu behaupten.\n\nDie 4 möchte eine eigenständige Identität und Weltanschauung entwickeln. Die 5 möchte verstehen, analysieren und geistig unabhängig bleiben. Die 8 möchte selbstbestimmt handeln und Einfluss nehmen.\n\nJe nach Reihenfolge entsteht daraus eine andere Persönlichkeit:\n• 4 zuerst: „Ich möchte meine eigene Weltanschauung entwickeln und meine persönliche Wahrheit vertreten.“\n• 5 zuerst: „Ich möchte die tieferen Zusammenhänge verstehen und daraus fundierte Erkenntnisse gewinnen.“\n• 8 zuerst: „Ich möchte selbst bestimmen, mein Wissen wirksam einsetzen und meine Unabhängigkeit sichern.“\n\nDer Gelehrte ist in seiner Grundstruktur ein intuitiver, wissbegieriger und beschützender Persönlichkeitstyp, dessen Individualität, Wissensorientierung und Durchsetzungskraft je nach Reihenfolge unterschiedlich miteinander verbunden werden.",
+  "orders_note": "Die Reihenfolge verändert nicht die drei vorhandenen Qualitäten, sondern ihre Hierarchie, Funktion und Ausdrucksform. Die zweite Zahl ist besonders wichtig, weil sie zeigt, welche Strategie der dominante Typ bevorzugt einsetzt. Die dritte Zahl wirkt als zusätzliche Färbung und beeinflusst, wie die beiden führenden Qualitäten nach außen ergänzt werden.",
+  "orders": {
+   "458": {
+    "name": "Intuitiver Philosoph",
+    "tag": "individualistisch, wissbegierig, tiefgründig und entschlossen",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem eine eigenständige Identität und persönliche Weltanschauung entwickeln. Die 5 hilft, diese geistig zu durchdringen. Die 8 sorgt dafür, dass die eigene Position auch nach außen vertreten wird.",
+    "motto": "4 zuerst: „Ich möchte meine eigene Weltanschauung entwickeln und meine persönliche Wahrheit vertreten.“",
+    "second": "Individualität wird durch Wissen und Analyse vertieft",
+    "summary": "Individualität wird durch Wissen und Analyse vertieft und durch Stärke vertreten.",
+    "text": "Die 4 steht an erster Stelle. Der Mensch möchte seine eigene Identität verstehen und eine unverwechselbare geistige und persönliche Position entwickeln.\n\nDie 5 unterstützt dieses Streben durch Wissensvertiefung, Analyse und selbstständiges Denken. Der Mensch möchte die Dinge bis auf ihre grundlegenden Strukturen durchdringen und sich nicht auf fremde Meinungen verlassen müssen.\n\nDie 8 verleiht schließlich den Mut, die gewonnenen Erkenntnisse selbstbewusst zu vertreten und gegen Widerstände zu verteidigen.\n\nDer 458 verbindet Individualität mit intellektueller Tiefe und Entschlossenheit. Er möchte nicht nur verstehen, sondern eigene Gedanken entwickeln, die Bestand haben und Einfluss nehmen können.",
+    "nuance": "Ein unabhängiger, intuitiver und tiefgründiger Denker, der seine eigene Weltanschauung entwickelt und den Mut besitzt, auch ungewöhnliche oder unbequeme Erkenntnisse auszusprechen.",
+    "shadow": "Intellektueller Stolz, emotionale Abschirmung und die Tendenz, sich durch Andersartigkeit oder kompromisslose Meinungen von anderen abzugrenzen."
+   },
+   "485": {
+    "name": "Entschlossener Individualdenker",
+    "tag": "eigenständig, willensstark, analytisch und meinungsfest",
+    "lead": "Herzführend (4 zuerst)",
+    "lead_text": "Die herzführenden Varianten möchten vor allem eine eigenständige Identität und persönliche Weltanschauung entwickeln. Die 5 hilft, diese geistig zu durchdringen. Die 8 sorgt dafür, dass die eigene Position auch nach außen vertreten wird.",
+    "motto": "4 zuerst: „Ich möchte meine eigene Weltanschauung entwickeln und meine persönliche Wahrheit vertreten.“",
+    "second": "Individualität wird durch Stärke und Selbstbehauptung geschützt",
+    "summary": "Individualität wird zuerst durch Selbstbehauptung geschützt und anschließend durch Wissen und Analyse fundiert.",
+    "text": "Auch hier steht die 4 an erster Stelle. Individualität und persönliche Überzeugung bilden den Ausgangspunkt.\n\nIm Unterschied zum 458 folgt jedoch die 8 vor der 5. Dadurch wird die Selbstbehauptung stärker betont. Der Mensch möchte seine eigene Position nicht nur entwickeln, sondern sie auch verteidigen und gegen fremde Einflussnahme schützen.\n\nDie 5 ergänzt diese Haltung durch Analyse, Wissen und strategisches Denken. Sie hilft, die eigene Position zu fundieren und unabhängig von äußeren Meinungen zu bleiben.",
+    "nuance": "Ein eigenständiger, willensstarker und tiefgründiger Mensch, der seine Überzeugungen konsequent vertritt und sich nicht gerne intellektuell oder persönlich bevormunden lässt.",
+    "shadow": "Rechthaberei, Abwehr von Kritik und die Tendenz, eigene Ansichten zu stark mit der persönlichen Identität zu verbinden."
+   },
+   "548": {
+    "name": "Analytischer Visionär",
+    "tag": "wissensorientiert, intuitiv, originell und durchsetzungsfähig",
+    "lead": "Kopfführend (5 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem verstehen, wie die Welt funktioniert und welche verborgenen Zusammenhänge bestehen. Die 4 verleiht der Wissenssuche Originalität und persönliche Bedeutung. Die 8 ermöglicht es, Erkenntnisse in Einfluss und Handlung umzusetzen.",
+    "motto": "5 zuerst: „Ich möchte die tieferen Zusammenhänge verstehen und daraus fundierte Erkenntnisse gewinnen.“",
+    "second": "Wissenssuche erhält emotionale Tiefe und persönliche Bedeutung",
+    "summary": "Wissen wird durch emotionale Tiefe und Individualität ergänzt und durch Entschlossenheit verwirklicht.",
+    "text": "Die 5 steht an erster Stelle. Der Mensch sucht zunächst nach Wissen, Verständnis und geistiger Unabhängigkeit.\n\nDie 4 an zweiter Stelle verleiht dieser Wissenssuche eine persönliche und emotionale Tiefe. Die Person möchte nicht nur objektive Informationen sammeln, sondern daraus eine eigenständige Weltanschauung entwickeln, die ihrer individuellen Wahrnehmung entspricht.\n\nDie 8 sorgt dafür, dass Erkenntnisse und Überzeugungen nicht nur theoretisch bleiben. Sie verleiht Entschlossenheit und die Bereitschaft, eigene Ideen zu vertreten und umzusetzen.",
+    "nuance": "Ein analytischer, intuitiver und origineller Mensch, der komplexe Zusammenhänge erkennt, daraus eigenständige Denkmodelle entwickelt und diese selbstbewusst vertritt.",
+    "shadow": "Übermäßige Analyse, geistiger Rückzug und die Tendenz, eigene Theorien zu stark zu verinnerlichen oder Kritik als Angriff auf die eigene geistige Unabhängigkeit zu erleben."
+   },
+   "584": {
+    "name": "Strategischer Denker",
+    "tag": "analytisch, unabhängig, strategisch und handlungsorientiert",
+    "lead": "Kopfführend (5 zuerst)",
+    "lead_text": "Die kopfführenden Varianten möchten vor allem verstehen, wie die Welt funktioniert und welche verborgenen Zusammenhänge bestehen. Die 4 verleiht der Wissenssuche Originalität und persönliche Bedeutung. Die 8 ermöglicht es, Erkenntnisse in Einfluss und Handlung umzusetzen.",
+    "motto": "5 zuerst: „Ich möchte die tieferen Zusammenhänge verstehen und daraus fundierte Erkenntnisse gewinnen.“",
+    "second": "Wissenssuche wird durch Durchsetzung und strategisches Handeln ergänzt",
+    "summary": "Wissen wird durch Durchsetzungskraft und strategische Umsetzung wirksam; die 4 verleiht ihm eine persönliche Färbung.",
+    "text": "Die 5 führt und sucht nach Wissen, Verständnis und geistiger Unabhängigkeit.\n\nDie 8 steht an zweiter Stelle und beeinflusst, wie dieses Wissen eingesetzt wird. Der Mensch möchte nicht nur Zusammenhänge erkennen, sondern auch Einfluss nehmen, Entscheidungen treffen und seine Erkenntnisse in wirksames Handeln übersetzen.\n\nDie 4 an dritter Stelle bringt eine persönliche und emotionale Färbung ein. Sie sorgt dafür, dass hinter dem strategischen Denken eine individuelle Sichtweise und ein Bedürfnis nach Authentizität bestehen.",
+    "nuance": "Ein unabhängiger, strategischer und entschlossener Mensch, der Wissen gezielt einsetzt, komplexe Situationen durchdringt und seine Erkenntnisse zur Gestaltung der Realität nutzt.",
+    "shadow": "Kontrollbedürfnis, intellektuelle Überlegenheit und die Tendenz, Gefühle zugunsten von Analyse, Strategie und Handlungsfähigkeit zurückzustellen."
+   },
+   "845": {
+    "name": "Unabhängiger Beschützer",
+    "tag": "kraftvoll, werteorientiert, tiefgründig und strategisch",
+    "lead": "Bauchführend (8 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem selbstbestimmt handeln und Einfluss nehmen. Die 5 sorgt für geistige Unabhängigkeit und strategische Weitsicht. Die 4 bringt persönliche Überzeugung und emotionale Tiefe ein.",
+    "motto": "8 zuerst: „Ich möchte selbst bestimmen, mein Wissen wirksam einsetzen und meine Unabhängigkeit sichern.“",
+    "second": "Stärke wird durch persönliche Werte und Individualität geprägt",
+    "summary": "Stärke dient der Verteidigung persönlicher Überzeugungen und wird durch Wissen und Analyse ergänzt.",
+    "text": "Die 8 steht an erster Stelle. Der Mensch möchte selbstbestimmt handeln, Einfluss nehmen und sich sowie andere vor Bedrohungen schützen.\n\nDie 4 an zweiter Stelle verleiht dieser Stärke eine persönliche und emotionale Grundlage. Die Person handelt häufig aus einer tiefen Überzeugung heraus und möchte nicht nur Macht ausüben, sondern für etwas stehen, das sie als authentisch und bedeutsam empfindet.\n\nDie 5 ergänzt diese Haltung durch Analyse, Wissen und strategische Weitsicht. Sie hilft, Situationen zu durchdringen und das eigene Handeln auf fundierte Erkenntnisse zu stützen.",
+    "nuance": "Ein kraftvoller, unabhängiger und werteorientierter Mensch, der seine Überzeugungen verteidigt und seine Stärke mit tiefgründigem Denken und strategischer Weitsicht verbindet.",
+    "shadow": "Übermäßiger Beschützerinstinkt, emotionale Härte und die Tendenz, andere zu kontrollieren, wenn die eigenen Werte oder die persönliche Unabhängigkeit bedroht erscheinen."
+   },
+   "854": {
+    "name": "Strategischer Machthaber",
+    "tag": "selbstbewusst, analytisch, unabhängig und zielorientiert",
+    "lead": "Bauchführend (8 zuerst)",
+    "lead_text": "Die bauchführenden Varianten möchten vor allem selbstbestimmt handeln und Einfluss nehmen. Die 5 sorgt für geistige Unabhängigkeit und strategische Weitsicht. Die 4 bringt persönliche Überzeugung und emotionale Tiefe ein.",
+    "motto": "8 zuerst: „Ich möchte selbst bestimmen, mein Wissen wirksam einsetzen und meine Unabhängigkeit sichern.“",
+    "second": "Stärke wird durch Wissen, Analyse und strategische Weitsicht unterstützt",
+    "summary": "Stärke wird durch Wissen und strategisches Denken abgesichert und erhält durch die 4 eine individuelle Färbung.",
+    "text": "Die 8 bildet das Zentrum. Der Mensch möchte selbstbestimmt handeln, Einfluss nehmen und die Kontrolle über wichtige Lebensbereiche behalten.\n\nDie 5 steht an zweiter Stelle und unterstützt die 8 durch Analyse, Beobachtung und strategisches Denken. Die Person möchte ihre Entscheidungen auf Wissen und Verständnis gründen und nicht unvorbereitet handeln.\n\nDie 4 an dritter Stelle verleiht dem Ganzen eine individuelle und emotionale Färbung. Sie bringt eine persönliche Weltanschauung und den Wunsch nach eigenständiger Identität ein.",
+    "nuance": "Ein selbstbewusster, strategischer und analytischer Mensch, der Wissen und Intuition nutzt, um unabhängig zu bleiben, Entscheidungen zu treffen und seine Ziele konsequent zu verfolgen.",
+    "shadow": "Übermäßige Kontrolle, emotionale Distanz und die Tendenz, Menschen oder Situationen zu stark nach strategischem Nutzen und Einflussmöglichkeiten zu beurteilen."
+   }
+  }
  },
  "459": {
   "name": "Kontemplativer",
