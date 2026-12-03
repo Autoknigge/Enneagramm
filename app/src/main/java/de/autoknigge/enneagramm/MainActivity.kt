@@ -421,6 +421,7 @@ class MainActivity : AppCompatActivity() {
                 if (variant.summary.isNotEmpty()) c.addView(text(variant.summary, 14f, INK), lp(8))
                 c.addView(text(variant.text, 15f, INK), lp(8))
                 if (variant.nuance.isNotEmpty()) c.addView(text("Nuance: ${variant.nuance}", 14f, INK), lp(8))
+                if (variant.strengths.isNotEmpty()) c.addView(text("Stärken: ${variant.strengths}", 14f, INK), lp(8))
                 if (variant.shadow.isNotEmpty()) c.addView(text("Schattenseite: ${variant.shadow}", 14f, DIM), lp(8))
                 if (variant.motto.isNotEmpty()) c.addView(text(variant.motto, 14f, INK), lp(8))
                 if (variant.lead.isNotEmpty()) c.addView(text("Grundausrichtung: ${variant.lead}" + (if (variant.leadText.isNotEmpty()) ". ${variant.leadText}" else ""), 13f, DIM), lp(10))
@@ -431,6 +432,16 @@ class MainActivity : AppCompatActivity() {
                 if (dist.isNotEmpty()) {
                     c.addView(text("Die zentrale Unterscheidung", 13f, GOLD, true), lp(18))
                     c.addView(text(dist, 14f, INK), lp(4))
+                }
+                val dirs = Tritype.field(this, d, "directions")
+                if (dirs.isNotEmpty()) {
+                    c.addView(text("Die drei Ausrichtungen", 13f, GOLD, true), lp(18))
+                    c.addView(text(dirs, 14f, INK), lp(4))
+                }
+                val closing = Tritype.field(this, d, "closing")
+                if (closing.isNotEmpty()) {
+                    c.addView(text("Zusammenfassende Charakterisierung", 13f, GOLD, true), lp(18))
+                    c.addView(text(closing, 14f, INK), lp(4))
                 }
             }
             val (flow, perPos) = Tritype.nuance(d)

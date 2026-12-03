@@ -129,7 +129,7 @@ object Tritype {
 
     class Variant(
         val name: String, val tag: String, val lead: String, val leadText: String, val motto: String, val second: String,
-        val summary: String, val text: String, val nuance: String, val shadow: String
+        val summary: String, val text: String, val nuance: String, val shadow: String, val strengths: String = ""
     )
 
     /** Ausformulierte Variante einer Reihenfolge, falls für die Gruppe vorhanden (zurzeit 479 und 478). */
@@ -138,7 +138,7 @@ object Tritype {
         val v = all.optJSONObject(key(d))?.optJSONObject("orders")?.optJSONObject(d.joinToString("")) ?: return null
         return Variant(
             v.optString("name"), v.optString("tag"), v.optString("lead"), v.optString("lead_text"), v.optString("motto"), v.optString("second"),
-            v.optString("summary"), v.optString("text"), v.optString("nuance"), v.optString("shadow")
+            v.optString("summary"), v.optString("text"), v.optString("nuance"), v.optString("shadow"), v.optString("strengths")
         )
     }
 
