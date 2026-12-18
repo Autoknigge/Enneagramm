@@ -15,8 +15,9 @@ bundle = svc.edits().bundles().upload(packageName=pkg, editId=edit, media_body=M
     os.environ["AAB"], mimetype="application/octet-stream", resumable=True)).execute()
 code = bundle["versionCode"]
 print("Version hochgeladen: Code", code)
-release = {"status": "completed", "versionCodes": [str(code)],
+release = {"status": os.environ.get("STATUS", "completed"), "versionCodes": [str(code)],
            "countryTargeting": {"countries": countries, "includeRestOfWorld": False}}
+if release["status"] == "inProgress": release["userFraction"] = float(os.environ.get("FRACTION", "0.99"))
 notes = os.environ.get("NOTES", "").strip()
 if notes:
     release["releaseNotes"] = [{"language": "de-DE", "text": notes[:500]}]
