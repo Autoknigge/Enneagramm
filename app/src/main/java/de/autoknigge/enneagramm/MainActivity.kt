@@ -189,8 +189,10 @@ class MainActivity : AppCompatActivity() {
                 setOnClickListener { backTo() }
             }, LinearLayout.LayoutParams(dp(46), dp(46)))
         } else top.setPadding(dp(16), dp(10), dp(14), dp(4))
-        top.addView(text(title, 20f, GOLD, true).apply { maxLines = 1 })
-        root.addView(top, LinearLayout.LayoutParams(MATCH, WRAP))
+        if (title.isNotEmpty() || backTo != null) {
+            top.addView(text(title, 20f, GOLD, true).apply { maxLines = 1 })
+            root.addView(top, LinearLayout.LayoutParams(MATCH, WRAP))
+        }
         val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(14), dp(6), dp(14), dp(14)) }
         content(col)
         if (scroll) root.addView(ScrollView(this).apply { addView(col, ViewGroup.LayoutParams(MATCH, WRAP)) }, LinearLayout.LayoutParams(MATCH, 0, 1f))
@@ -228,12 +230,18 @@ class MainActivity : AppCompatActivity() {
 
     private fun showHome() {
         back.clear()
-        screen("Die Matrix des Lebendigen", null, { c ->
-            c.addView(android.widget.ImageView(this).apply {
+        screen("", null, { c ->
+            // Logo scrollt mit nach oben; Version klein im freien Platz oben rechts im Logo
+            val ver = try { packageManager.getPackageInfo(packageName, 0).versionName ?: "" } catch (e: Exception) { "" }
+            val logoBox = FrameLayout(this)
+            logoBox.addView(android.widget.ImageView(this).apply {
                 setImageResource(R.drawable.logo_enneagramm)
                 adjustViewBounds = true
                 contentDescription = "Enneagramm"
-            }, LinearLayout.LayoutParams(MATCH, WRAP))
+            }, FrameLayout.LayoutParams(MATCH, WRAP))
+            if (ver.isNotEmpty()) logoBox.addView(text(ver, 10f, Color.parseColor("#F2C94C")).apply { setShadowLayer(3f, 0f, 1f, Color.BLACK) },
+                FrameLayout.LayoutParams(WRAP, WRAP, Gravity.TOP or Gravity.END).apply { topMargin = dp(14); rightMargin = dp(24) })
+            c.addView(logoBox, LinearLayout.LayoutParams(MATCH, WRAP))
             c.addView(text("Das Enneagramm · von Marc Krekler", 14f, DIM).apply { gravity = Gravity.CENTER }, lp(8))
             val last = prefs.getInt("page", 0)
             if (last > 0) c.addView(bigButton("📖", "Weiterlesen", "Seite ${last + 1} von $pageCount") { push { showHome() }; openReader(last) }, lp(16))
