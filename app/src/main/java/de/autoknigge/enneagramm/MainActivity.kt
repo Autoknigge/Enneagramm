@@ -350,7 +350,14 @@ class MainActivity : AppCompatActivity() {
 
     private fun showToc() {
         screen("Inhalt", { goBack() }, { c ->
-            for ((lvl, title, page) in TOC) {
+            for ((idx, entry) in TOC.withIndex()) {
+                val (lvl, title, page) = entry
+                if (idx == 4) {
+                    // Native Anzeige als eine Zeile im Verzeichnis (nur mit Einwilligung und wenn geladen)
+                    val adSlot = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+                    c.addView(adSlot, lp(12))
+                    adManager.loadNative(adSlot, GOLD, INK, PANEL)
+                }
                 val row = LinearLayout(this).apply {
                     gravity = Gravity.CENTER_VERTICAL
                     background = if (lvl == 0) card() else null

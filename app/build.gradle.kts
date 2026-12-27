@@ -19,6 +19,10 @@ val admobInterstitialId: String =
     (project.findProperty("ADMOB_INTERSTITIAL_ID") as String?)?.takeIf { it.isNotBlank() }
         ?: "ca-app-pub-7178658520690671/6436820256"
 
+val admobNativeId: String =
+    (project.findProperty("ADMOB_NATIVE_ID") as String?)?.takeIf { it.isNotBlank() }
+        ?: "ca-app-pub-7178658520690671/6780611169"
+
 // Parallele Test-Fassung: mit -PTEST_SUFFIX=.tritype entsteht eine eigene App neben der Play-Version.
 val testSuffix: String = (project.findProperty("TEST_SUFFIX") as String?)?.takeIf { it.isNotBlank() } ?: ""
 
@@ -51,6 +55,7 @@ android {
         buildConfigField("String", "ADMOB_BANNER_ID", "\"$admobBannerId\"")
         buildConfigField("String", "ADMOB_OPEN_ID", "\"$admobOpenId\"")
         buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"$admobInterstitialId\"")
+        buildConfigField("String", "ADMOB_NATIVE_ID", "\"$admobNativeId\"")
     }
 
     signingConfigs {
